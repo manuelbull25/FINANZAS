@@ -1,0 +1,705 @@
+account;category;currency;amount;ref_currency_amount;type;payment_type;note;date;transfer;payee;labels
+BBVA;Telephony, mobile phone;COP;57042;57042;Expense;Credit card;;2026-12-04T14:24:32.000Z;false;COMCEL SA;Suscripciones
+BBVA;Groceries;COP;190000;190000;Expense;Transfer;;2026-12-04T14:19:18.000Z;false;LINA JAVELA;
+BBVA;Health care, doctor;COP;119801;119801;Expense;Debit card;PLAN MEDICINA;2026-12-04T14:07:49.601Z;false;EPS COLSANITAS;
+BBVA;Health care, doctor;COP;119801;119801;Expense;Debit card;PLAN MEDICINA;2026-12-04T14:05:37.325Z;false;EPS COLSANITAS;
+BBVA;Missing;COP;117997.88;117997.88;Expense;Cash;;2026-12-04T11:00:00.000Z;false;;
+Efectivo;Restaurant, fast-food;COP;32000;32000;Expense;Cash;Almuerzo Viaje;2026-11-05T18:22:37.241Z;false;;Comida por fuera
+Efectivo;Restaurant, fast-food;COP;24300;24300;Expense;Cash;Postre Angie;2026-11-04T18:13:00.000Z;false;Popsy;
+BBVA;Missing;COP;1982034.06;1982034.06;Income;Cash;AJUSTE;2026-08-13T22:50:23.000Z;false;;
+BBVA;Food & Drinks;COP;63350;63350;Expense;Debit card;Elementos de ASEO;2026-08-13T16:41:00.000Z;false;MAS POR MENOS;CASA
+BBVA;Maintenance, repairs;COP;10000;10000;Expense;Transfer;Manguera LAVADORA;2026-08-13T16:23:00.000Z;false;Manguera LAVADORA;
+NU CUENTA AHORROS;Bar, cafe;COP;33634;33634;Expense;Cash;;2026-07-11T14:09:49.109Z;false;Helado Arándano;
+NU CUENTA AHORROS;Bar, cafe;COP;21084;21084;Expense;Mobile payment;Café y snacs;2026-07-11T10:09:01.934Z;false;El chiflas;
+Efectivo;Active sport, fitness;COP;35000;35000;Expense;Cash;Transporte Bicicleta;2026-06-26T09:50:15.072Z;false;;
+Efectivo;Taxi;COP;10000;10000;Expense;Cash;;2026-06-26T09:49:40.716Z;false;;Transporte
+BBVA;Wellness, beauty;COP;60000;60000;Expense;Transfer;Terapias,;2026-05-14T22:47:00.000Z;false;Marcela Psicologa;
+NU CUENTA AHORROS;Charity, gifts;COP;400000;400000;Expense;Transfer;;2026-05-14T22:42:00.000Z;false;MARIELA MARTINEZ;
+TC BBVA;Telephony, mobile phone;COP;53549;53549;Expense;Credit card;;2026-05-14T20:58:00.000Z;false;COMCEL SA;Suscripciones
+BBVA;Groceries;COP;95730;95730;Expense;Debit card;Compra Mercado;2026-05-14T16:34:00.000Z;false;Mas Por menos;
+BBVA;Health and beauty;COP;355056;355056;Expense;Debit card;;2026-05-06T14:32:56.494Z;false;Colsanitas;Salud
+BBVA;Health and beauty;COP;355056;355056;Expense;Debit card;;2026-05-06T14:32:43.595Z;false;Colsanitas;Salud
+BBVA;Health and beauty;COP;355056;355056;Expense;Debit card;;2026-05-06T14:27:44.223Z;false;Colsanitas;Salud
+Efectivo;Services;COP;2000;2000;Expense;Cash;Servicio Baño;2026-05-01T09:50:54.511Z;false;Terminal;
+Efectivo;Holiday, trips, hotels;COP;20000;20000;Expense;Cash;2 Horas de cápsulas;2026-05-01T09:49:04.136Z;false;Cápsulas;
+Efectivo;Transfer, withdraw;COP;250000;250000;Income;Cash;;2026-05-01T09:45:52.841Z;true;;
+BBVA;Transfer, withdraw;COP;250000;250000;Expense;Cash;;2026-05-01T09:45:52.841Z;true;;
+BBVA;Transportation;COP;123000;123000;Expense;Cash;Bogotá - Barrancabermeja;2026-05-01T09:29:00.000Z;false;Copetran;Transporte
+Efectivo;Transportation;COP;104000;104000;Expense;Cash;Gaitán -Bogota;2026-05-01T03:00:00.000Z;false;Transporte La Macarena;Transporte
+BBVA;Drug-store, chemist;COP;2000;2000;Expense;Cash;Mareol;2026-05-01T01:51:00.000Z;false;La Macarena;
+Efectivo;Restaurant, fast-food;COP;30000;30000;Expense;Cash;;2026-05-01T01:00:00.000Z;false;Llano grande;Comida por fuera
+Efectivo;Bar, cafe;COP;10000;10000;Expense;Cash;;2026-04-30T22:33:16.329Z;false;Puerto Huevo;Comida por fuera
+BBVA;Charity, gifts;COP;400000;400000;Expense;Transfer;;2026-04-30T09:55:00.000Z;false;MARIELA MARTINEZ;
+NU CAJITAS;Missing;COP;2578542.01;2578542.01;Expense;Cash;AJUSTE;2026-04-25T21:43:13.767Z;false;AJUSTE;
+NU CUENTA AHORROS;Missing;COP;8567.46;8567.46;Expense;Cash;AJSUTE;2026-04-25T21:41:48.242Z;false;AJSUTE;
+TC NU;Missing;COP;254046.9;254046.9;Expense;Cash;AJUSTE;2026-04-25T21:41:06.253Z;false;AJUSTE;
+TC BBVA;Missing;COP;211976.03;211976.03;Income;Cash;AJUSTE;2026-04-25T21:38:09.110Z;false;AJUSTE;
+BBVA;Missing;COP;908047.71;908047.71;Income;Cash;AJUSTE;2026-04-25T21:35:16.920Z;false;AJUSTE;
+Efectivo;Transfer, withdraw;COP;1537270;1537270;Expense;Cash;;2026-02-14T22:09:22.740Z;true;;
+BBVA;Missing;COP;1601965.58;1601965.58;Expense;Cash;;2026-02-14T17:56:25.762Z;false;;
+BBVA;Food & Drinks;COP;53000;53000;Expense;Debit card;Pollo ASEO;2025-12-15T17:15:00.513Z;false;Asadero mac pollo;Comida por fuera, CASA
+Efectivo;Taxi;COP;7500;7500;Expense;Cash;;2025-12-15T16:55:00.892Z;false;TAXI;Transporte
+Efectivo;Others;COP;1300;1300;Expense;Cash;FOTOCOPIAS IMPRESION MATRUCLA CUROS EAN;2025-12-15T16:10:00.769Z;false;FOTOCOPIAS;Estudios Y Cursos
+BBVA;Shopping;COP;64000;64000;Expense;Debit card;Varias;2025-12-14T19:19:00.081Z;false;DOLLARCITY;
+BBVA;Communication, PC;COP;80000;80000;Expense;Transfer;TAPETE GRABACIONES;2025-12-13T22:06:00.169Z;false;TIENDA MAXPRINTER S.A.S;NUBERAL, ACTIVOS
+BBVA;Communication, PC;COP;20000;20000;Expense;Cash;COMPRA CPC ADAPTADOR TICO C a LIGH;2025-12-13T21:57:00.900Z;false;FLOR LUCIA MAHECHA GONZALEZ;NUBERAL, ACTIVOS
+BBVA;Charity, gifts;COP;20000;20000;Expense;Transfer;Envio dinero - SNEIDER ECHAVEZ;2025-12-13T15:46:00.471Z;false;MARIELA MARTINEZ;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;;2025-12-12T18:37:00.551Z;false;Coopetran;Transporte
+BBVA;Bar, cafe;COP;17800;17800;Expense;Debit card;Postre;2025-12-12T17:11:00.596Z;false;MC DONALDS;Comida por fuera
+BBVA;Restaurant, fast-food;COP;89800;89800;Expense;Debit card;ALMUERO BGA;2025-12-12T17:07:00.237Z;false;crepesywaffle;Comida por fuera
+BBVA;Food & Drinks;COP;34000;34000;Expense;Debit card;Cafe;2025-12-12T16:02:00.368Z;false;Juan valdez parqu;Comida por fuera
+Efectivo;Taxi;COP;12500;12500;Expense;Cash;;2025-12-12T12:01:07.242Z;false;;Transporte
+Efectivo;Transfer, withdraw;COP;100000;100000;Income;Cash;;2025-12-12T11:42:00.153Z;true;BBVA RETIRO;
+BBVA;Transfer, withdraw;COP;100000;100000;Expense;Cash;;2025-12-12T11:42:00.153Z;true;BBVA RETIRO;
+BBVA;Restaurant, fast-food;COP;15000;15000;Expense;Cash;DESAYUNO TEMRINAL BGA;2025-12-12T11:39:00.495Z;false;EUGENIO NUNEZ	;Comida por fuera
+BBVA;Communication, PC;COP;146664.58;146664.58;Expense;Debit card;Compra CABLE Y FUNDA CEL;2025-12-12T05:26:00.145Z;false;AMAZON;NUBERAL, ACTIVOS
+TC BBVA;Transportation;COP;115000;115000;Expense;Credit card;PASAJE BARRANCABERMEJA - BOGOTA;2025-12-12T00:03:00.560Z;false;COPETRAN ;Transporte
+Efectivo;Transportation;COP;30000;30000;Expense;Transfer;;2025-12-11T20:39:00.062Z;false;Copetran;Transporte
+TC BBVA;Health care, doctor;COP;90200;90200;Expense;Credit card;Compra Vales;2025-12-11T18:52:00.747Z;false;COLSANITAS;Salud
+BBVA;Food & Drinks;COP;50000;50000;Expense;Transfer;Alitas;2025-12-11T02:14:00.283Z;false;MARAVILLAS;Comida por fuera
+BBVA;Charity, gifts;COP;100000;100000;Expense;Transfer;Envio dinero;2025-12-10T23:07:00.668Z;false;MARIELA MARTINEZ;
+BBVA;Transportation;COP;30000;30000;Expense;Cash;;2025-12-10T22:43:00.330Z;false;Coopetran;Transporte
+Skandia;Transfer, withdraw;COP;350000;350000;Expense;Transfer;RETIRO;2025-12-10T22:25:00.804Z;true;SKANDIA;
+BBVA;Transfer, withdraw;COP;350000;350000;Income;Transfer;RETIRO;2025-12-10T22:25:00.489Z;true;SKANDIA;
+BBVA;Food & Drinks;COP;131800;131800;Expense;Debit card;Almuerzo Madre;2025-12-10T22:08:00.434Z;false;Crepesywaffle;Comida por fuera
+BBVA;Gifts, joy;COP;35500;35500;Expense;Transfer;COMPRA GALLETAS OFICINA ICC;2025-12-10T20:05:00.133Z;false;DAVID JIMENEZ;
+BBVA;Health care, doctor;COP;106199;106199;Expense;Debit card;PLAN MEDICINA;2025-12-10T16:59:00.291Z;false;EPS COLSANITAS;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;;2025-12-10T12:15:00.427Z;false;Copetran;Transporte
+BBVA;Drug-store, chemist;COP;53000;53000;Expense;Debit card;Gotas ojos;2025-12-10T01:39:00.123Z;false;Drogueria alemana;
+BBVA;Health and beauty;COP;30000;30000;Expense;Debit card;CORTE STEVEN;2025-12-10T01:24:00.348Z;false;SP BARBER STUDIO;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;;2025-12-09T11:45:00.435Z;false;Coopetran;Transporte
+BBVA;Shopping;COP;108118;108118;Expense;Debit card;COMRPA JABONES CECILIA;2025-12-08T14:16:00.294Z;false;AMAZON;
+BBVA;Wellness, beauty;COP;60000;60000;Expense;Transfer;;2025-12-07T01:27:00.886Z;false;JHONNIER ARLEY DOMINGUEZ RUIZ;🔥
+BBVA;Software, apps, games;COP;59900;59900;Expense;Debit card;;2025-12-06T23:08:00.017Z;false;APPLE;Suscripciones
+BBVA;Transportation;COP;30000;30000;Expense;Debit card;;2025-12-06T02:55:00.732Z;false;NELSON PACHECO;Transporte
+BBVA;Food & Drinks;COP;26000;26000;Expense;Transfer;;2025-12-06T01:49:00.581Z;false;LUDWIG AMADO;Comida por fuera
+BBVA;Drug-store, chemist;COP;221000;221000;Expense;Transfer;FUXION;2025-12-05T16:20:00.879Z;false;LUDWIG AMADO;
+BBVA;Long distance;COP;218950;218950;Expense;Credit card;Vuelo Bogotá Barrancabermeja;2025-12-05T13:16:00.329Z;false;AVIANCA;Transporte
+BBVA;Drug-store, chemist;COP;16600;16600;Expense;Debit card;FUXION;2025-12-04T20:35:00.067Z;false;HECTOR DANIEL;
+BBVA;Groceries;COP;50000;50000;Expense;Transfer;CAFE RUBIALES;2025-12-04T20:04:00.786Z;false;ROSALBINA RAMIREZ ARIAS;
+BBVA;Charity, gifts;COP;300000;300000;Expense;Transfer;Envio dinero;2025-12-04T19:05:00.554Z;false;MARIELA MARTINEZ;
+BBVA;Transfer, withdraw;COP;170000;170000;Expense;Cash;;2025-12-04T16:03:00.846Z;true;RETIRO;
+Efectivo;Transfer, withdraw;COP;170000;170000;Income;Cash;;2025-12-04T16:03:00.846Z;true;RETIRO;
+BBVA;Gifts, joy;COP;55000;55000;Income;Transfer;REGALO LUCHO;2025-12-03T16:47:00.248Z;false;JOHN ALEXANDER DIAZ TIRADO;
+BBVA;Others;COP;10000;10000;Expense;Transfer;;2025-12-02T23:08:00.172Z;false;JHONNIER ARLEY DOMINGUEZ RUIZ;🔥
+BBVA;Long distance;COP;288200.42;288200.42;Expense;Debit card;Vuelo Bogotá Barrancabermeja;2025-12-02T15:46:00.176Z;false;AVIANCA;Transporte
+BBVA;Lottery, gambling;COP;20000;20000;Expense;Transfer;RIFA;2025-12-02T12:34:00.986Z;false;RAUL ENRIQUE ACOSTA PEDROZA;
+TC BBVA;Drug-store, chemist;COP;442500;442500;Expense;Credit card;PROTEINA. CREATINA > GALLETAS;2025-12-01T19:07:00.039Z;false;MUTANTES SHOP;SUPPLEMENTOS
+BBVA;Health and beauty;COP;210000;210000;Expense;Transfer;COLONIAS SAI;2025-12-01T17:05:00.751Z;false;NELSON FERNANDO MOSQUERA GARZON;
+TC BBVA;Gifts, joy;COP;222766;222766;Expense;Credit card;PANALERA;2025-11-30T13:03:00.036Z;false;VALENTINO;VALENTINO
+BBVA;Clothes & Footwear;COP;278800;278800;Expense;Debit card;CAMISILLAS;2025-11-30T02:53:00.469Z;false;REMANECENCE;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;Pasaje BUCARAMANGA - BARRANCABERMEJA;2025-11-24T19:20:00.398Z;false;Coopetran;Transporte
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;PASAJE BUCARAMANGA - BARRANCABERMEJA;2025-10-30T14:17:02.611Z;false;Coopetran;Transporte
+BBVA;Charity, gifts;COP;400000;400000;Expense;Transfer;;2025-09-16T12:55:00.000Z;false;MARIELA MARTINEZ;
+BBVA;Charity, gifts;COP;100000;100000;Expense;Transfer;;2025-09-16T12:49:00.000Z;false;Maria - Prima;
+BBVA;Reynera;COP;173551;173551;Expense;Debit card;Comida + Arena;2025-09-16T12:44:00.000Z;false;Laika;
+BBVA;Software, apps, games;COP;83900;83900;Expense;Debit card;;2025-09-16T11:42:00.000Z;false;Apple;
+TC BBVA;Interests, dividends;COP;80209;80209;Expense;Credit card;INTERESES;2025-09-15T20:58:32.335Z;false;PAGO TC;PAGO TC
+BBVA;Wage, invoices;COP;3079307;3079307;Income;Transfer;Salario 1 SEPTIEMBRE;2025-09-15T18:10:00.295Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Energy, utilities;COP;305754;305754;Expense;Web payment;Recibo Luz Inscredial;2025-09-15T13:57:00.648Z;false;ESSA;
+BBVA;Charity, gifts;COP;25000;25000;Expense;Debit card;;2025-09-15T01:49:00.907Z;false;SNEIDER ECHAVEZ;
+BBVA;Restaurant, fast-food;COP;38000;38000;Expense;Mobile payment;;2025-09-14T19:02:00.080Z;false;RUBIALITO;Comida por fuera
+BBVA;Bar, cafe;COP;34000;34000;Expense;Debit card;Comida;2025-09-13T02:22:00.783Z;false;Duflo;Comida por fuera
+BBVA;Restaurant, fast-food;COP;48000;48000;Expense;Mobile payment;Pan ;2025-09-13T02:18:00.090Z;false;PANADERIA EL PAN HORNEADO;Comida por fuera
+BBVA;Maintenance, repairs;COP;50000;50000;Expense;Transfer;Prestamos Adelanto Aseo;2025-09-12T19:21:00.998Z;false;ANGIE;
+BBVA;Drug-store, chemist;COP;140000;140000;Income;Transfer;Maria paula, Bloqueadores;2025-09-12T16:17:00.320Z;false;AMAZON;Skincare
+TC BBVA;Drug-store, chemist;COP;40420;40420;Expense;Credit card;Medicina Sneider;2025-09-11T15:15:00.140Z;false;La Rebaja Online;
+TC BBVA;Long distance;COP;243350;243350;Expense;Debit card;Vuelo Bogotá Barrancabermeja;2025-09-11T13:25:00.011Z;false;AVIANCA;Transporte
+TC BBVA;Software, apps, games;COP;58791;58791;Expense;Credit card;;2025-09-11T03:27:00.330Z;false;Adobe;Suscripciones
+TC BBVA;Drug-store, chemist;COP;110708;110708;Expense;Credit card;Condones y cintas para dormir ;2025-09-10T01:14:00.437Z;false;AMAZON;
+BBVA;Charity, gifts;COP;30000;30000;Expense;Transfer;;2025-09-09T22:31:00.852Z;false;SNEIDER ECHAVEZ;
+BBVA;Charity, gifts;COP;30000;30000;Expense;Transfer;Ensalada Salome;2025-09-09T16:33:00.633Z;false;Fruteria de Olga;
+BBVA;Charity, gifts;COP;20000;20000;Expense;Transfer;;2025-09-09T16:27:00.006Z;false;J Ramos;🔥
+BBVA;Restaurant, fast-food;COP;106000;106000;Expense;Web payment;Pizza suegros;2025-09-09T01:33:00.635Z;false;PAL CAMINITO;Comida por fuera
+BBVA;Restaurant, fast-food;COP;16000;16000;Expense;Debit card;;2025-09-08T18:36:00.464Z;false;RUBIALITO;Comida por fuera
+BBVA;Restaurant, fast-food;COP;21000;21000;Expense;Mobile payment;Almuerzo;2025-09-07T21:03:00.463Z;false;INVERSIONES RUBIALITO;Comida por fuera
+BBVA;Wellness, beauty;COP;100000;100000;Expense;Transfer;2 Terapias, ;2025-09-06T22:45:00.085Z;false;Marcela Psicologa;
+TC BBVA;Insurances;COP;3900;3900;Expense;Credit card;Oncologico;2025-09-06T20:25:00.000Z;false;BBVA;SEGUROS
+BBVA;Drug-store, chemist;COP;110400;110400;Expense;Transfer;ON Suplemento;2025-09-04T01:44:00.891Z;false;Ludwig amado ;
+Efectivo;Food & Drinks;COP;5000;5000;Expense;Cash;;2025-09-03T20:08:53.643Z;false;Puerto huevo;
+BBVA;Restaurant, fast-food;COP;84000;84000;Expense;Transfer;Almuerzo;2025-09-03T17:16:00.458Z;false;La casa gourmet d;Comida por fuera
+TC BBVA;Drug-store, chemist;COP;127750;127750;Expense;Credit card;Jabonería cara;2025-09-03T15:35:00.416Z;false;Swissjust latinoa;Skincare, JUST
+BBVA;Transfer, withdraw;COP;200000;200000;Expense;Cash;;2025-09-03T05:46:00.384Z;true;RETIRO TERMINAL BOGOTA;
+Efectivo;Transfer, withdraw;COP;200000;200000;Income;Cash;;2025-09-03T05:46:00.384Z;true;RETIRO TERMINAL BOGOTA;
+BBVA;Charity, gifts;COP;400000;400000;Expense;Transfer;;2025-09-02T20:36:00.564Z;false;MARIELA MARTINEZ;
+BBVA;Maintenance, repairs;COP;100000;100000;Expense;Transfer;ASEO CASA;2025-09-02T20:30:00.549Z;false;Angie;
+TC BBVA;Groceries;COP;24000;24000;Expense;Credit card;;2025-09-02T17:16:00.288Z;false;Dollarcity barran;
+BBVA;Wellness, beauty;COP;38500;38500;Expense;Transfer;Arreglo unas;2025-09-02T16:54:00.847Z;false;CLOUD UNAS;
+TC BBVA;Transportation;COP;85250;85250;Expense;Credit card;PASAJE BARRANCABERMEJA - BOGOTA;2025-09-02T04:38:00.321Z;false;COPETRAN ;Transporte
+BBVA;Maintenance, repairs;COP;184900;184900;Expense;Transfer;Maquina gas;2025-09-01T22:53:00.121Z;false;DRINKMATE;
+TC BBVA;Restaurant, fast-food;COP;143131;143131;Expense;Credit card;Comida;2025-09-01T18:33:00.469Z;false;Pal caminito;Comida por fuera
+BBVA;Wellness, beauty;COP;25000;25000;Expense;Mobile payment;Corte;2025-09-01T16:14:00.879Z;false;SP BARBER STUDIO;
+BBVA;Restaurant, fast-food;COP;37900;37900;Expense;Mobile payment;;2025-09-01T00:11:00.648Z;false;PACHOS PIZZA;Comida por fuera
+BBVA;Drug-store, chemist;COP;159625;159625;Expense;Debit card;Vitamina B12;2025-08-31T20:58:00.385Z;false;Farmatodo carrrer;
+BBVA;Clothes & Footwear;COP;324800;324800;Expense;Debit card;Pantaloneta y Camiseta;2025-08-30T21:48:54.797Z;false;NIKE - CC UNICO;
+TC BBVA;Restaurant, fast-food;COP;29400;29400;Expense;Credit card;Helado;2025-08-30T20:35:00.546Z;false;Bh2 crepes y waff;Comida por fuera
+BBVA;Restaurant, fast-food;COP;55000;55000;Expense;Debit card;PIZZA;2025-08-30T19:23:00.127Z;false;Drive pizza unico;Comida por fuera
+BBVA;Transfer, withdraw;COP;200000;200000;Expense;Cash;;2025-08-30T19:00:00.291Z;true;RETIRO CAJERO BBVA TERMIANL BUCARA;
+Efectivo;Transfer, withdraw;COP;200000;200000;Income;Cash;;2025-08-30T19:00:00.291Z;true;RETIRO CAJERO BBVA TERMIANL BUCARA;
+BBVA;Wage, invoices;COP;3668680;3668680;Income;Transfer;Salario 2 Agosto;2025-08-29T22:09:41.576Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Transfer, withdraw;COP;749264.14;749264.14;Expense;Cash;PAGO TC;2025-08-29T20:26:00.171Z;true;BBVA;PAGO TC
+TC BBVA;Transfer, withdraw;COP;749264.14;749264.14;Income;Cash;PAGO TC;2025-08-29T20:26:00.171Z;true;BBVA;PAGO TC
+TC BBVA;Telephony, mobile phone;COP;56800;56800;Expense;Credit card;;2025-08-25T20:25:00.215Z;false;COMCEL SA;Suscripciones
+TC BBVA;Drug-store, chemist;COP;254076;254076;Expense;Credit card;Compra Bloqueadores Solares;2025-08-25T19:31:00.680Z;false;AMAZON;Skincare
+TC BBVA;Transfer, withdraw;COP;604000;604000;Income;Transfer;PAGO CUOTA TC;2025-08-25T17:34:21.465Z;true;BBVA;PAGO TC
+BBVA;Transfer, withdraw;COP;604000;604000;Expense;Transfer;PAGO CUOTA TC;2025-08-25T17:34:21.465Z;true;BBVA;PAGO TC
+TC BBVA;Lending, renting;COP;103855;103855;Expense;Credit card;Cremas Sra Cecilia;2025-08-25T16:12:00.768Z;false;AMAZON ;
+TC NU;Interests, dividends;COP;14703.73;14703.73;Expense;Credit card;AJUSTE;2025-08-20T16:29:56.236Z;false;NU;PAGO PRESTAMOS
+TC NU;Transfer, withdraw;COP;228.15;228.15;Income;Transfer;;2025-08-20T16:28:55.124Z;true;NU;PAGO PRESTAMOS
+NU CUENTA AHORROS;Transfer, withdraw;COP;228.15;228.15;Expense;Transfer;;2025-08-20T16:28:55.124Z;true;NU;PAGO PRESTAMOS
+BBVA;Others;COP;31.01;31.01;Income;Transfer;;2025-08-20T14:50:54.965Z;false;AJUSTES;
+BBVA;Wage, invoices;COP;1001582;1001582;Income;Transfer;Salario VACACIONES ;2025-08-20T01:06:00.159Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+TC BBVA;Telephony, mobile phone;COP;19950;19950;Expense;Debit card;PAGO MENSUALIDAD PLAN DE DATOS;2025-08-19T18:34:00.852Z;false;TIGO;NUBERAL
+BBVA;Long distance;COP;267380;267380;Expense;Debit card;Vuelo Bogotá Barrancabermeja;2025-08-19T18:27:00.473Z;false;AVIANCA;Transporte
+BBVA;Food & Drinks;COP;40000;40000;Income;Transfer;Reintegro gasto asado;2025-08-19T13:53:00.171Z;false;JOSE FELIX;Comida por fuera
+BBVA;Food & Drinks;COP;40000;40000;Income;Transfer;Reintegro pago ASADO;2025-08-19T13:22:00.289Z;false;LUDWIG AMADO;Comida por fuera
+BBVA;Food & Drinks;COP;15000;15000;Income;Transfer;Asado;2025-08-18T23:23:00.329Z;false;JOSE FELIX ;Comida por fuera
+BBVA;Food & Drinks;COP;19000;19000;Expense;Mobile payment;;2025-08-18T18:48:00.618Z;false;RUBIALITO;Comida por fuera
+BBVA;Food & Drinks;COP;41000;41000;Income;Transfer;Reintegro comida;2025-08-18T18:42:00.620Z;false;LUDWIG AMADO;Comida por fuera
+BBVA;Food & Drinks;COP;78000;78000;Expense;Transfer;;2025-08-18T00:32:00.880Z;false;PANADERIA EL PAN HORNEADO;Comida por fuera
+BBVA;Food & Drinks;COP;30000;30000;Expense;Transfer;ALmuerzo;2025-08-17T19:03:00.417Z;false;INVERSIONES RUBIALITO;Comida por fuera
+BBVA;Food & Drinks;COP;22000;22000;Expense;Mobile payment;;2025-08-17T15:07:00.197Z;false;PANADERIA EL PAN HORNEADO;Comida por fuera
+BBVA;Loans, interests;COP;100000;100000;Expense;Transfer;PRESTAMO ANDRES ESCOBAR;2025-08-16T19:12:00.354Z;false;ANDRES ESCOBAR;
+BBVA;Software, apps, games;COP;83900;83900;Expense;Debit card;;2025-08-16T11:42:00.003Z;false;Apple;
+BBVA;Wage, invoices;COP;2193570;2193570;Income;Transfer;Salario 1 Quincena Agosto;2025-08-16T01:19:00.045Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Energy, utilities;COP;336544;336544;Expense;Web payment;Recibo Luz Inscredial;2025-08-15T20:07:00.119Z;false;ESSA;
+BBVA;Health care, doctor;COP;106199;106199;Expense;Debit card;PLAN MEDICINA;2025-08-15T20:01:00.081Z;false;EPS COLSANITAS;
+BBVA;Holiday, trips, hotels;COP;130000;130000;Expense;Mobile payment;;2025-08-14T08:44:00.345Z;false;HOTEL CRYSTAL;ICC SAS
+Efectivo;Transportation;COP;90000;90000;Expense;Cash;ENTRADA Turno - BOGOTA - GAITAN;2025-08-13T08:30:00.938Z;false;FLOTA LA MACARENA;Transporte
+Efectivo;Others;COP;200000;200000;Income;Cash;;2025-08-13T07:54:00.159Z;false;RETIRO TERMINAL BOGOTA;
+BBVA;Others;COP;200000;200000;Expense;Cash;;2025-08-13T07:54:00.159Z;false;RETIRO TERMINAL BOGOTA;
+TC BBVA;Transportation;COP;84550;84550;Expense;Web payment;BCA- BGO;2025-08-12T14:04:00.716Z;false;COPETRAN;Transporte
+BBVA;Active sport, fitness;COP;180000;180000;Expense;Mobile payment;PROTEINA;2025-08-12T13:40:00.580Z;false;PROFITNESS;
+BBVA;Maintenance, repairs;COP;22800;22800;Expense;Mobile payment;REPARACION LAMAPRA;2025-08-12T13:27:00.150Z;false;ELECTROFER;
+BBVA;Loans, interests;COP;100000;100000;Expense;Transfer;PRESTAMO;2025-08-12T13:15:00.181Z;false;SNEIDER ECHAVEZ;
+TC BBVA;Life & Entertainment;COP;10526;10526;Income;Credit card;Pago con puntos CINEPOLIS;2025-08-12T04:52:00.052Z;false;BBVA;
+TC BBVA;Shopping;COP;124086;124086;Expense;Credit card;;2025-08-12T01:43:00.997Z;false;AMAZON;
+TC BBVA;Shopping;COP;82751;82751;Expense;Credit card;COMPRA VIC;2025-08-10T23:46:00.186Z;false;AMAZON;
+TC BBVA;Software, apps, games;COP;58791;58791;Expense;Credit card;;2025-08-10T23:00:00.041Z;false;Adobe;Suscripciones
+BBVA;Food & Drinks;COP;15000;15000;Expense;Mobile payment;HELADOS;2025-08-10T21:27:00.187Z;false;BIANCA HELADERIA;Comida por fuera
+BBVA;Parking;COP;2300;2300;Expense;Debit card;Parqueadero;2025-08-10T21:25:00.598Z;false;CENTRO COMERCIAL SAN SILVESTRE;
+BBVA;Life & Entertainment;COP;62000;62000;Expense;Transfer;;2025-08-10T18:41:00.465Z;false;CINEPOLIS;
+TC BBVA;Life & Entertainment;COP;24400;24400;Expense;Credit card;;2025-08-10T18:38:00.336Z;false;CINEPOLIS;
+BBVA;Services;COP;50000;50000;Expense;Transfer;Aseo;2025-08-10T00:00:00.236Z;false;ANGUIE;
+BBVA;Charity, gifts;COP;60000;60000;Expense;Transfer;;2025-08-09T23:23:00.022Z;false;MARIEL MARTINEZ;
+BBVA;Dues & grants;COP;430000;430000;Income;Transfer;JUST - COMPRA AMAZON - ASEO;2025-08-09T03:50:00.538Z;false;VICTOR DOMINGUEZ;
+BBVA;Drug-store, chemist;COP;49000;49000;Expense;Cash;SEX TOYS;2025-08-08T23:42:00.060Z;false;KAMASUTRA;
+BBVA;Shopping;COP;93000;93000;Expense;Debit card;;2025-08-07T20:35:00.541Z;false;DOLLARCITY;
+BBVA;Groceries;COP;123500;123500;Expense;Cash;;2025-08-07T17:53:00.846Z;false;SYUMARKET;
+BBVA;Active sport, fitness;COP;25000;25000;Expense;Transfer;Gym;2025-08-07T00:12:00.292Z;false;ALEJO SARMIENTO;
+BBVA;Health and beauty;COP;43000;43000;Expense;Transfer;Arreglo pies;2025-08-07T00:06:00.338Z;false;CIELO SPA;
+BBVA;Health and beauty;COP;30000;30000;Expense;Transfer;Arreglo unas ;2025-08-06T15:42:00.762Z;false;CIELO SPA;
+BBVA;Charity, gifts;COP;20000;20000;Expense;Transfer;;2025-08-06T00:28:00.072Z;false;SNEIDER ECHAVEZ;
+Efectivo;Groceries;COP;16000;16000;Expense;Cash;Aguacate y Gaseosa;2025-08-05T18:00:00.495Z;false;TIENDA;
+Efectivo;Groceries;COP;9000;9000;Expense;Cash;Yuca y Platano verde;2025-08-05T16:59:00.686Z;false;TORCOROMA;
+BBVA;Groceries;COP;103100;103100;Expense;Mobile payment;;2025-08-05T16:51:00.709Z;false;CARNES TORCOROMA;
+BBVA;Health and beauty;COP;25000;25000;Expense;Mobile payment;Corte cabello ;2025-08-05T16:39:00.767Z;false;JORGE SILVA;
+TC BBVA;Reynera;COP;160111;160111;Expense;Debit card;Comida;2025-08-05T14:34:00.325Z;false;Laika;
+BBVA;Groceries;COP;171475;171475;Expense;Debit card;;2025-08-04T20:16:43.629Z;false;MAS POR MENOS;
+BBVA;Home, garden;COP;115000;115000;Expense;Debit card;;2025-08-04T20:15:03.812Z;false;Dollarcity;
+Efectivo;Food & Drinks;COP;10000;10000;Expense;Cash;;2025-08-04T15:08:00.156Z;false;AGUACATES;
+BBVA;Food & Drinks;COP;47000;47000;Expense;Transfer;;2025-08-04T00:42:00.432Z;false;CARNUDOS;Comida por fuera
+BBVA;Others;COP;560000;560000;Expense;Debit card;;2025-08-03T18:58:05.725Z;false;BBVA;PAGO TC
+TC BBVA;Others;COP;560000;560000;Income;Debit card;;2025-08-03T18:58:05.725Z;false;BBVA;PAGO TC
+TC BBVA;Insurances;COP;3900;3900;Expense;Credit card;SEGURO ONCOLOGICO;2025-08-03T02:40:00.802Z;false;BBVA;SEGUROS
+BBVA;Food & Drinks;COP;22600;22600;Expense;Debit card;;2025-08-03T00:42:00.540Z;false;JUAN VALDEZ;Comida por fuera
+Efectivo;Taxi;COP;20000;20000;Expense;Cash;;2025-08-02T12:46:00.997Z;false;INDRIVER;Transporte
+BBVA;Food & Drinks;COP;34400;34400;Expense;Debit card;Desayuno El Dorado;2025-08-02T10:01:00.000Z;false;Creps and Waffles;Comida por fuera
+Efectivo;Transfer, withdraw;COP;200000;200000;Income;Cash;;2025-08-02T09:30:00.000Z;true;BBVA;
+BBVA;Transfer, withdraw;COP;200000;200000;Expense;Cash;;2025-08-02T09:30:00.000Z;true;BBVA;
+BBVA;Food & Drinks;COP;38000;38000;Expense;Cash;Comida María Paula;2025-08-02T02:52:00.000Z;false;MR WINGS;Comida por fuera
+Efectivo;Transportation;COP;90000;90000;Expense;Cash;;2025-08-02T01:48:00.726Z;false;Transporte La Macarena;Transporte
+BBVA;Charity, gifts;COP;30000;30000;Expense;Transfer;;2025-08-01T01:33:00.412Z;false;SNEIDER ECHAVEZ;
+TC BBVA;Missing;COP;592279.51;592279.51;Expense;Credit card;AJUSTE TC;2025-07-31T18:57:04.827Z;false;BBVA;
+BBVA;Drug-store, chemist;COP;135000;135000;Expense;Transfer;Skin Care;2025-07-31T18:35:00.760Z;false;ANIMUS LAB;Skincare
+BBVA;Wage, invoices;COP;1160899;1160899;Income;Transfer;Salario VACACIONES 1 JULIO;2025-07-31T15:40:00.489Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Charity, gifts;COP;240598.75;240598.75;Expense;Cash;;2025-07-31T15:05:00.821Z;false;MARIELA MARTINEZ;
+BBVA;Loans, interests;COP;1259401.25;1259401.25;Expense;Cash;PAGO TC ;2025-07-31T15:05:00.224Z;false;BANCO BOGOTA;PAGO PRESTAMOS
+BBVA;Food & Drinks;COP;110000;110000;Expense;Transfer;Ensalada frutas;2025-07-30T21:19:00.089Z;false;JIMMY ENSALADAS;Comida por fuera
+BBVA;Drug-store, chemist;COP;198250;198250;Expense;Transfer;Pedido Just;2025-07-30T20:15:00.964Z;false;SWISSJUST LATIN;JUST
+BBVA;Wage, invoices;COP;1595409;1595409;Income;Transfer;Salario Julio 2da quincena;2025-07-30T18:08:00.443Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Groceries;COP;11000;11000;Expense;Debit card;Helados;2025-07-29T18:43:00.684Z;false;RUBIALITO;Comida por fuera
+BBVA;Charity, gifts;COP;50000;50000;Expense;Debit card;;2025-07-29T02:38:00.471Z;false;SNEIDER ECHAVEZ;
+BBVA;Food & Drinks;COP;121000;121000;Expense;Debit card;Comida;2025-07-29T01:01:00.864Z;false;RUBIALITO;Comida por fuera
+BBVA;Groceries;COP;15000;15000;Expense;Mobile payment;Almuerzo;2025-07-27T18:18:00.823Z;false;INVERSIONES RUBIALITO;Comida por fuera
+TC BBVA;Long distance;COP;223230;223230;Expense;Debit card;Vuelo Bogotá Barrancabermeja;2025-07-27T14:17:00.623Z;false;AVIANCA;Transporte
+TC BBVA;Clothes & Footwear;COP;417854;417854;Expense;Credit card;Zapatos Adidas Runnign;2025-07-26T05:36:00.895Z;false;AMAZON;
+Skandia;Others;COP;500000;500000;Expense;Transfer;Retiro a BBVA;2025-07-26T02:28:00.266Z;false;SKANDIA;
+BBVA;Others;COP;500000;500000;Income;Transfer;Retiro a BBVA;2025-07-26T02:28:00.266Z;false;SKANDIA;
+BBVA;Charity, gifts;COP;30000;30000;Expense;Transfer;;2025-07-24T21:01:00.251Z;false;SNEIDER ECHAVEZ;
+TC BBVA;Telephony, mobile phone;COP;56800;56800;Expense;Credit card;JULIO;2025-07-24T20:19:00.463Z;false;COMCEL SA;Suscripciones
+BBVA;Charity, gifts;COP;150000;150000;Expense;Transfer;Examen Sneider ySalome ;2025-07-23T15:46:00.000Z;false;MARIELA MARTINEZ;
+Efectivo;Electronics, accessories;COP;20000;20000;Expense;Cash;Vidrio Celular;2025-07-23T15:04:00.453Z;false;XITEC - Celulares;
+BBVA;Food & Drinks;COP;15000;15000;Expense;Transfer;Desayuno;2025-07-23T14:45:00.831Z;false;RESTAURANTE GAITAN;Comida por fuera
+Efectivo;Transportation;COP;90000;90000;Expense;Cash;Salida Turno;2025-07-23T05:41:00.729Z;false;Transporte La Macarena;Transporte
+BBVA;Others;COP;200000;200000;Expense;Cash;RETIRO;2025-07-23T05:40:00.150Z;false;TERMINAL BOGOTA;
+Efectivo;Others;COP;200000;200000;Income;Cash;RETIRO;2025-07-23T05:40:00.150Z;false;TERMINAL BOGOTA;
+BBVA;Drug-store, chemist;COP;185000;185000;Expense;Debit card;Magnesio y suplementos;2025-07-23T03:26:00.421Z;false;FARMATODO;
+Efectivo;Transportation;COP;83000;83000;Expense;Cash;PASAJE PIEDECUENTAS - BOGOTA;2025-07-22T18:50:00.605Z;false;COPETRAN ;Transporte
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;Viaje BARRRANCA _ BUCARAMANGA ;2025-07-22T10:21:00.023Z;false;Copetran;Transporte
+BBVA;Health care, doctor;COP;106199;106199;Expense;Debit card;PLAN MEDICINA;2025-07-21T19:02:00.000Z;false;EPS COLSANITAS;
+BBVA;Bar, cafe;COP;12000;12000;Expense;Mobile payment;Cafe;2025-07-21T14:10:00.000Z;false;LA BARISTA CAFE;Comida por fuera
+BBVA;Transportation;COP;2300;2300;Expense;Debit card;Parqueadero JUMBO;2025-07-21T14:01:00.062Z;false;CENTRO COMERCIAL SAN SILVESTRE;
+BBVA;Others;COP;250000;250000;Expense;Cash;BVA;2025-07-21T13:59:00.604Z;false;RETIRO CAJERO BBVA;
+Efectivo;Others;COP;250000;250000;Income;Cash;BVA;2025-07-21T13:59:00.604Z;false;RETIRO CAJERO BBVA;
+BBVA;Groceries;COP;33950;33950;Expense;Debit card;Comestibles;2025-07-21T13:55:00.325Z;false;CENCOSUD COLOMBIA SAS;
+BBVA;Food & Drinks;COP;41000;41000;Expense;Transfer;Helado;2025-07-20T19:51:00.544Z;false;BIANCA HELADERIA;Comida por fuera
+BBVA;Restaurant, fast-food;COP;58740;58740;Expense;Debit card;Comida Pizza con LUZ;2025-07-19T23:35:00.154Z;false;CAPRICHOS;Comida por fuera
+BBVA;Food & Drinks;COP;39500;39500;Expense;Mobile payment;Comida asiatica;2025-07-19T22:25:00.807Z;false;SYUMARKET ;Comida por fuera
+BBVA;Drug-store, chemist;COP;27700;27700;Expense;Debit card;Acondicionador cabello;2025-07-19T22:15:00.386Z;false;EL HUECO;
+BBVA;Food & Drinks;COP;35000;35000;Expense;Mobile payment;Postres y comida asiatica;2025-07-19T22:00:00.933Z;false;SYUMARKET ;Comida por fuera
+BBVA;Groceries;COP;76719;76719;Expense;Debit card;Comentibles - Mercado;2025-07-18T23:22:00.530Z;false;SUPERMERCADO MAS POR MENOS ;
+BBVA;Groceries;COP;19500;19500;Expense;Debit card;Energisante;2025-07-18T23:00:00.517Z;false;TABACO Y RON;
+BBVA;Health and beauty;COP;25000;25000;Expense;Mobile payment;Corte Cabello ;2025-07-18T21:18:00.044Z;false;PELUQUERIA ;
+BBVA;Public transport;COP;7000;7000;Expense;Transfer;Transporte;2025-07-18T20:19:00.758Z;false;INDRIVER;Transporte
+BBVA;Health and beauty;COP;23000;23000;Expense;Mobile payment;Arreglo unas ;2025-07-18T20:01:00.050Z;false;CLOUD SPA AND COFFEE;
+BBVA;Restaurant, fast-food;COP;42000;42000;Expense;Mobile payment;Almuerzo con LUZ;2025-07-18T17:37:00.394Z;false;COCINA VERDE;Comida por fuera
+BBVA;Charity, gifts;COP;400000;400000;Expense;Transfer;Envio dinero;2025-07-18T15:03:00.219Z;false;MARIELA MARTINEZ;
+BBVA;Groceries;COP;87682;87682;Expense;Debit card;Comestibles;2025-07-17T00:24:00.150Z;false;SUPERMERCADO MAS POR MENOS;
+BBVA;Health and beauty;COP;714500;714500;Expense;Web payment;Pedido;2025-07-16T20:58:00.544Z;false;JUST;JUST
+TC NU;Others;COP;149929.07;149929.07;Income;Web payment;PAGO CUOTA;2025-07-16T20:33:00.614Z;false;NU TC;
+BBVA;Others;COP;149929.07;149929.07;Expense;Web payment;PAGO CUOTA;2025-07-16T20:33:00.614Z;false;NU TC;
+BBVA;Software, apps, games;COP;83900;83900;Expense;Debit card;Suscripción APPLE+;2025-07-16T11:42:00.873Z;false;Apple;
+BBVA;Wage, invoices;COP;3243858;3243858;Income;Transfer;Salario 1 Quincena Julio;2025-07-15T21:05:11.489Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Active sport, fitness;COP;25000;25000;Expense;Transfer;Semana GYM;2025-07-15T00:18:00.408Z;false;CAF GYM;
+Efectivo;Taxi;COP;20600;20600;Expense;Cash;;2025-07-13T20:57:00.032Z;false;UBER;Transporte
+BBVA;Bar, cafe;COP;11800;11800;Expense;Debit card;Postre;2025-07-13T20:07:00.494Z;false;MC DONALDS HELADOS;Comida por fuera
+BBVA;Bar, cafe;COP;11800;11800;Expense;Debit card;Postre ;2025-07-13T20:03:00.277Z;false;Mimo s delacuesta;Comida por fuera
+BBVA;Food & Drinks;COP;94000;94000;Expense;Mobile payment;Almuerzo Piedecuesta;2025-07-13T18:17:00.753Z;false;BIRDS LA GARZA;Comida por fuera
+BBVA;Life & Entertainment;COP;160000;160000;Expense;Debit card;CINE;2025-07-12T22:42:00.305Z;false;CINE COLOMBIA;
+BBVA;Restaurant, fast-food;COP;61800;61800;Expense;Debit card;Almeurzo ;2025-07-12T20:03:00.100Z;false;LONG HANG - CC UNICO BGA;Comida por fuera
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;;2025-07-12T17:15:00.638Z;false;Copetran;Transporte
+BBVA;Groceries;COP;85770;85770;Expense;Debit card;Comestibles;2025-07-12T01:48:00.211Z;false;CENCOSUD BCA;
+BBVA;Life & Entertainment;COP;22000;22000;Expense;Debit card;;2025-07-11T23:13:00.943Z;false;CINEPOLIS;Comida por fuera
+BBVA;Life & Entertainment;COP;60000;60000;Expense;Debit card;;2025-07-11T22:55:00.376Z;false;CINEPOLIS;Comida por fuera
+BBVA;Life & Entertainment;COP;32400;32400;Expense;Debit card;Boletas;2025-07-11T22:53:00.776Z;false;CINEPOLIS;Comida por fuera
+BBVA;Food & Drinks;COP;27000;27000;Expense;Transfer;almuerzo;2025-07-11T18:04:00.298Z;false;SAN MARCO;Comida por fuera
+TC BBVA;Software, apps, games;COP;58791;58791;Expense;Credit card;;2025-07-11T03:04:00.046Z;false;Adobe;Suscripciones
+BBVA;Food & Drinks;COP;33500;33500;Expense;Mobile payment;Helado;2025-07-10T20:54:00.182Z;false;BIANCA;Comida por fuera
+BBVA;Food & Drinks;COP;55000;55000;Expense;Transfer;Almuerzo;2025-07-10T17:10:00.529Z;false;DONA MIRIAM;Comida por fuera
+BBVA;Charity, gifts;COP;80000;80000;Expense;Transfer;;2025-07-10T05:18:00.282Z;false;COMIDA;🔥
+BBVA;Charity, gifts;COP;30000;30000;Expense;Transfer;;2025-07-10T03:27:00.917Z;false;COMPRA;🔥
+BBVA;Charity, gifts;COP;20000;20000;Expense;Transfer;;2025-07-10T02:31:00.235Z;false;COMIDA;🔥
+BBVA;Others;COP;200000;200000;Expense;Cash;;2025-07-09T12:22:00.852Z;false;RETIRO EL DORADO;
+Efectivo;Others;COP;200000;200000;Income;Cash;;2025-07-09T12:22:00.852Z;false;RETIRO EL DORADO;
+BBVA;Reynera;COP;86800;86800;Expense;Debit card;Snacks y Plato ;2025-07-09T12:15:00.093Z;false;Wawaw el dorado;
+BBVA;Bar, cafe;COP;41700;41700;Expense;Debit card;Desayuno;2025-07-09T10:44:00.886Z;false;CAFE QUINDIO;Comida por fuera
+BBVA;Taxi;COP;18000;18000;Expense;Transfer;Taxi DOGOTA EL DORADO;2025-07-09T09:02:00.952Z;false;INDRIVER;Transporte
+BBVA;Drug-store, chemist;COP;251000;251000;Expense;Transfer;Productos FUXION;2025-07-08T21:30:00.443Z;false;LUDWIG FUXION;
+BBVA;Food & Drinks;COP;20000;20000;Income;Transfer;Devolution comida;2025-07-08T01:36:00.708Z;false;DUFLO;Comida por fuera
+BBVA;Food & Drinks;COP;41900;41900;Expense;Debit card;;2025-07-08T01:34:00.872Z;false;DUFLO;Comida por fuera
+TC BBVA;Insurances;COP;3900;3900;Expense;Credit card;;2025-07-06T02:45:00.349Z;false;BBVA;SEGUROS
+BBVA;Drug-store, chemist;COP;57000;57000;Expense;Transfer;LECHE PARA SALOME;2025-07-05T03:19:00.528Z;false;DANIEL SARMIENTO;
+Efectivo;Taxes;COP;57000;57000;Expense;Transfer;PAGO RENTA ABONO;2025-07-04T15:14:00.042Z;false;DIAN;
+BBVA;Reynera;COP;193397;193397;Expense;Debit card;Comida + Arena;2025-07-03T13:12:00.000Z;false;Laika;
+BBVA;Clothes & Footwear;COP;193210;193210;Expense;Debit card;Compra Camisilla y Gorra;2025-07-03T12:39:00.000Z;false;REMANENCE;
+BBVA;Energy, utilities;COP;308260;308260;Expense;Web payment;Recibo Luz Inscredial;2025-07-03T12:28:00.000Z;false;ESSA;
+TC BBVA;Drug-store, chemist;COP;137405;137405;Expense;Credit card;Bloqueadores solares;2025-07-03T03:28:00.839Z;false;AMAZON;
+TC BBVA;Others;COP;555259;555259;Income;Transfer;;2025-07-03T00:45:00.531Z;false;PAGO TC;
+BBVA;Others;COP;555259;555259;Expense;Transfer;;2025-07-03T00:45:00.531Z;false;PAGO TC;
+BBVA;Long distance;COP;197770;197770;Expense;Debit card;Vuelo Bogotá Barrancabermeja;2025-06-30T16:31:43.287Z;false;LATAM;Transporte
+BBVA;Others;COP;142465;142465;Expense;Transfer;Pago recibo casa Piedecuetsa;2025-06-30T04:19:00.887Z;false;ESSA;
+BBVA;Food & Drinks;COP;74400;74400;Expense;Debit card;Comida;2025-06-30T01:20:00.724Z;false;DUFLO;Comida por fuera
+TC BBVA;Active sport, fitness;COP;324447.28;324447.28;Expense;Credit card;;2025-06-29T18:33:23.808Z;false;CBUM;
+BBVA;Charity, gifts;COP;150000;150000;Expense;Transfer;Cumpleaños Sneider;2025-06-29T18:19:00.000Z;false;Mariela Martínez;
+Efectivo;Restaurant, fast-food;COP;30000;30000;Expense;Cash;Pago almuerzo y Lechona;2025-06-29T17:00:00.000Z;false;Rubialito;Comida por fuera
+BBVA;Health care, doctor;COP;300000;300000;Expense;Transfer;Abono Baños;2025-06-28T20:58:00.000Z;false;Steven Quintero;
+BBVA;Drug-store, chemist;COP;100000;100000;Expense;Transfer;Pastillas;2025-06-28T20:57:00.000Z;false;Oscar conde;
+BBVA;Gifts, joy;COP;136620;136620;Expense;Transfer;Productos Madre;2025-06-28T20:53:00.000Z;false;Eddison Natura;
+BBVA;Telephony, mobile phone;COP;96297;96297;Expense;Debit card;PAGO PLAN CELULAR LÍNEA CANCELADA;2025-06-28T20:43:00.000Z;false;TIGO;
+BBVA;Telephony, mobile phone;COP;19950;19950;Expense;Debit card;PAGO MENSUALIDAD PLAN DE DATOS;2025-06-28T20:33:00.000Z;false;TIGO;NUBERAL
+BBVA;Charity, gifts;COP;500000;500000;Expense;Transfer;;2025-06-28T13:21:00.000Z;false;Mariela Martínez;
+BBVA;Investments;COP;28900;28900;Expense;Transfer;NUBERAL;2025-06-27T15:05:00.280Z;false;CAMARA DE COMERCIO;NUBERAL
+BBVA;Wage, invoices;COP;3108550;3108550;Income;Transfer;Salario Segunda quincena JUNIO 2025;2025-06-27T13:30:00.053Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Others;COP;848677.24;848677.24;Expense;Transfer;Pago TC;2025-06-27T02:36:00.987Z;false;BBVA;PAGO TC
+TC BBVA;Others;COP;848677.24;848677.24;Income;Transfer;Pago TC;2025-06-27T02:36:00.987Z;false;BBVA;PAGO TC
+BBVA;Charity, gifts;COP;80000;80000;Expense;Transfer;;2025-06-26T16:16:00.233Z;false;Elian;🔥
+BBVA;Food & Drinks;COP;75000;75000;Expense;Transfer;Comida;2025-06-26T14:36:00.578Z;false;EL BUEN SABOR;Comida por fuera
+BBVA;Charity, gifts;COP;20000;20000;Expense;Transfer;;2025-06-25T21:29:00.030Z;false;Elian;🔥
+BBVA;Taxes;COP;110000;110000;Expense;Transfer;;2025-06-25T13:48:00.915Z;false;DIAN;
+BBVA;Health care, doctor;COP;106199;106199;Expense;Debit card;PLAN MEDICINA;2025-06-24T18:23:01.220Z;false;EPS COLSANITAS;
+BBVA;Software, apps, games;COP;40000;40000;Expense;Mobile payment;Suscripción YouTube +, Disney;2025-06-24T12:29:00.000Z;false;Oscar Conder;Suscripciones
+BBVA;Software, apps, games;COP;13500;13500;Expense;Mobile payment;Suscripción YouTube +, Disney;2025-06-24T12:29:00.000Z;false;Oscar Conder;Suscripciones
+TC BBVA;Telephony, mobile phone;COP;56800;56800;Expense;Credit card;;2025-06-24T05:51:00.776Z;false;COMCEL SA;Suscripciones
+BBVA;Food & Drinks;COP;40000;40000;Income;Transfer;;2025-06-22T17:44:00.165Z;false;LUDWIG ;Comida por fuera
+BBVA;Food & Drinks;COP;117000;117000;Expense;Debit card;;2025-06-22T17:42:00.382Z;false;INVERSIONES RUBIALITO;Comida por fuera
+BBVA;Investments;COP;547900;547900;Expense;Transfer;Nuberal;2025-06-21T15:53:00.849Z;false;CAMARA DE COMERCIO;NUBERAL
+BBVA;Food & Drinks;COP;37000;37000;Income;Transfer;;2025-06-20T19:12:00.299Z;false;REINTEGRO;Comida por fuera
+BBVA;Food & Drinks;COP;40000;40000;Expense;Transfer;;2025-06-20T11:32:00.147Z;false;LUDWIG;Comida por fuera
+BBVA;Wage, invoices;COP;3323446;3323446;Income;Transfer;PRIMA JUNIO ;2025-06-20T01:08:00.010Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Groceries;COP;297120;297120;Expense;Debit card;Compras inicio turno;2025-06-19T19:47:00.000Z;false;Éxito Gaitan;
+BBVA;Software, apps, games;COP;2000;2000;Expense;Mobile payment;Suscripción YouTube +, Disney;2025-06-19T19:47:00.000Z;false;Oscar Conder;Suscripciones
+BBVA;Software, apps, games;COP;40000;40000;Expense;Mobile payment;Suscripción YouTube +, Disney;2025-06-19T19:47:00.000Z;false;Oscar Conder;Suscripciones
+BBVA;Restaurant, fast-food;COP;38000;38000;Expense;Debit card;Almuerzo puerto Gaitán;2025-06-19T19:05:00.000Z;false;Casa Gourmet;Comida por fuera
+Efectivo;Transportation;COP;48000;48000;Expense;Cash;Villavo - Gaitán;2025-06-19T15:15:00.000Z;false;Transporte La Macarena;Transporte
+Efectivo;Transportation;COP;44000;44000;Expense;Cash;Bogotá villavo;2025-06-19T10:20:00.000Z;false;Transporte La Macarena;Transporte
+BBVA;Others;COP;200000;200000;Expense;Cash;Retiro Terminal;2025-06-19T09:34:00.746Z;false;BBVA ;
+Efectivo;Others;COP;200000;200000;Income;Cash;Retiro Terminal;2025-06-19T09:34:00.746Z;false;BBVA ;
+BBVA;Drug-store, chemist;COP;245304;245304;Expense;Transfer;Skin Care;2025-06-18T22:08:00.233Z;false;CRUZ VERDE;
+BBVA;Services;COP;60000;60000;Expense;Transfer;Aseo casa;2025-06-17T22:20:00.041Z;false;ANGIE;
+BBVA;Transportation;COP;96000;96000;Expense;Debit card;PASAJE BARRANCABERMEJA - BOGOTA;2025-06-17T16:16:00.996Z;false;COPETRAN ;Transporte
+BBVA;Software, apps, games;COP;83900;83900;Expense;Debit card;;2025-06-16T11:41:00.755Z;false;Apple;Suscripciones
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;;2025-06-15T19:26:00.252Z;false;Copetran;Transporte
+BBVA;Food & Drinks;COP;64000;64000;Expense;Transfer;;2025-06-15T17:30:00.217Z;false;CINNAMON;Comida por fuera
+Efectivo;Transfer, withdraw;COP;200000;200000;Income;Debit card;;2025-06-15T01:38:00.021Z;true;RETIRO BBVA;
+BBVA;Transfer, withdraw;COP;200000;200000;Expense;Debit card;;2025-06-15T01:38:00.021Z;true;RETIRO BBVA;
+BBVA;Food & Drinks;COP;54500;54500;Expense;Debit card;;2025-06-15T00:54:00.188Z;false;SIN REGISTRO;Comida por fuera
+TC NU;Clothes & Footwear;COP;147500;147500;Expense;Credit card;;2025-06-14T23:52:00.120Z;false;Shopping TEXT piedecuesta;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;;2025-06-14T20:47:00.462Z;false;Copetran;Transporte
+Efectivo;Restaurant, fast-food;COP;27600;27600;Expense;Cash;Helados;2025-06-14T18:43:00.000Z;false;Mimos;Comida por fuera
+BBVA;Investments;COP;480000;480000;Expense;Transfer;MIEL;2025-06-14T16:19:00.213Z;false;ALEXANDER MARTINEZ;MIEL
+Efectivo;Transfer, withdraw;COP;400000;400000;Income;Debit card;;2025-06-14T16:09:00.849Z;true;RETIRO CAJERO TERMINAL BUCARA;
+BBVA;Transfer, withdraw;COP;400000;400000;Expense;Debit card;;2025-06-14T16:09:00.849Z;true;RETIRO CAJERO TERMINAL BUCARA;
+BBVA;Energy, utilities;COP;323548;323548;Expense;Web payment;Recibo Luz Inscredial;2025-06-14T15:58:00.000Z;false;ESSA;
+Efectivo;Taxi;COP;22100;22100;Expense;Cash;;2025-06-14T13:37:00.258Z;false;UBER;Transporte
+BBVA;Lottery, gambling;COP;105000;105000;Expense;Debit card;PAGO POLLA ;2025-06-14T11:24:00.400Z;false;LUDWIG AMADO;
+BBVA;Investments;COP;300000;300000;Expense;Transfer;Pago Cristian ;2025-06-14T11:03:00.412Z;false;NUBERAL;NUBERAL
+BBVA;Wage, invoices;COP;3531629;3531629;Income;Transfer;Salario 1 quincena Junio;2025-06-14T01:21:00.405Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Reynera;COP;40500;40500;Expense;Debit card;Compra productos Aseo - Reynera;2025-06-13T23:37:00.000Z;false;Dollar City;
+BBVA;Drug-store, chemist;COP;12480;12480;Expense;Debit card;Productos aseo;2025-06-13T23:19:00.000Z;false;D1;
+BBVA;Drug-store, chemist;COP;27000;27000;Expense;Debit card;;2025-06-13T11:07:00.024Z;false;Estanco tabaco y RON;
+BBVA;Groceries;COP;32000;32000;Expense;Debit card;Huevos y queso;2025-06-11T21:16:00.286Z;false;SAZA;
+BBVA;Food & Drinks;COP;78700;78700;Expense;Debit card;;2025-06-11T20:08:00.403Z;false;KFC;Comida por fuera
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;Girón - BCA;2025-06-11T16:46:00.000Z;false;Copetran;Transporte
+BBVA;Clothes & Footwear;COP;194900;194900;Expense;Debit card;Vela y aromatizante ropa;2025-06-11T14:09:00.000Z;false;LOTO DL SVR;
+BBVA;Long distance;COP;30000;30000;Expense;Transfer;AJUSTE VUELO ;2025-06-11T12:54:00.760Z;false;AVIANCA;Transporte
+BBVA;Groceries;COP;74700;74700;Expense;Debit card;;2025-06-11T12:00:00.562Z;false;DEJAMU ;
+TC BBVA;Software, apps, games;COP;58791;58791;Expense;Credit card;;2025-06-11T03:21:00.376Z;false;Adobe;Suscripciones
+BBVA;Transportation;COP;90000;90000;Expense;Debit card;;2025-06-10T14:58:00.066Z;false;Transporte La Macarena;Transporte
+BBVA;Lottery, gambling;COP;5000;5000;Income;Debit card;;2025-06-10T13:33:00.900Z;false;POLLA;
+TC BBVA;Insurances;COP;3900;3900;Expense;Credit card;;2025-06-08T02:41:00.992Z;false;BBVA;SEGUROS
+BBVA;Taxes;COP;200000;200000;Expense;Debit card;;2025-06-07T18:58:00.717Z;false;DIAN;
+BBVA;Reynera;COP;209486;209486;Expense;Debit card;COMIDA RHEYNERA;2025-06-07T12:25:00.359Z;false;Laika;
+BBVA;Groceries;COP;111000;111000;Expense;Debit card;COMIDA;2025-06-07T02:28:00.675Z;false;DUFLO;Comida por fuera
+BBVA;Lottery, gambling;COP;5000;5000;Income;Debit card;;2025-06-06T07:45:00.951Z;false;POLLA;
+BBVA;Financial investments;COP;117796;117796;Expense;Debit card;;2025-06-05T01:54:00.347Z;false;HAPPY;
+BBVA;Charity, gifts;COP;20000;20000;Expense;Debit card;CORTE CABELLO;2025-06-03T18:57:00.168Z;false;JOSE DOMINGUEZ;🔥
+BBVA;Investments;COP;109165;109165;Expense;Debit card;Accesoriso ;2025-06-03T18:19:06.852Z;false;TEMU;MIEL
+BBVA;Financial investments;COP;118924;118924;Expense;Transfer;;2025-06-03T14:57:00.154Z;false;HAPPY;
+TC BBVA;Business trips;COP;275710;275710;Expense;Credit card;;2025-06-03T03:43:00.146Z;false;AVIANCA;Transporte
+TC NU;Transfer, withdraw;COP;195166;195166;Income;Transfer;PAGO TARJETA;2025-06-02T14:35:00.163Z;true;NU;PAGO TC
+BBVA;Transfer, withdraw;COP;195166;195166;Expense;Transfer;PAGO TARJETA;2025-06-02T14:35:00.163Z;true;NU;PAGO TC
+BBVA;Food & Drinks;COP;11000;11000;Expense;Debit card;;2025-06-01T17:48:00.117Z;false;INVERSIONES RUBIALITO ;Comida por fuera
+BBVA;Stationery, tools;COP;117682;117682;Expense;Debit card;Accesorios ;2025-06-01T13:59:00.140Z;false;TEMU;
+BBVA;Wage, invoices;COP;3212315;3212315;Income;Transfer;Salario Segunda quincena  Mayo;2025-05-31T01:25:00.478Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+BBVA;Transfer, withdraw;COP;10000;10000;Expense;Transfer;;2025-05-31T00:55:00.299Z;true;NEQUI;
+BBVA;Transfer, withdraw;COP;512693.96;512693.96;Expense;Transfer;Pago TC;2025-05-30T22:00:00.362Z;true;BBVA;PAGO TC
+TC BBVA;Transfer, withdraw;COP;512693.96;512693.96;Income;Transfer;Pago TC;2025-05-30T22:00:00.362Z;true;BBVA;PAGO TC
+BBVA;Life & Entertainment;COP;300000;300000;Expense;Debit card;;2025-05-30T21:50:00.936Z;false;STIVEN QUINTERO;
+BBVA;Charity, gifts;COP;400000;400000;Expense;Transfer;;2025-05-30T21:17:00.058Z;false;MARIELA MARTINEZ;
+BBVA;Others;COP;120000;120000;Expense;Transfer;;2025-05-30T02:23:00.791Z;false;GERARDO CAMPO;
+Efectivo;Transportation;COP;90000;90000;Expense;Cash;Bogota - Puerto Gaitan;2025-05-28T06:24:00.000Z;false;Transporte La Macarena;Transporte
+BBVA;Transfer, withdraw;COP;200000;200000;Expense;Debit card;;2025-05-28T06:23:00.442Z;true;RETIRO BBVA;
+Efectivo;Transfer, withdraw;COP;200000;200000;Income;Debit card;;2025-05-28T06:23:00.442Z;true;RETIRO BBVA;
+BBVA;Transfer, withdraw;COP;300000;300000;Income;Transfer;;2025-05-27T20:39:00.579Z;true;SKANDIA;
+Skandia;Transfer, withdraw;COP;300000;300000;Expense;Transfer;;2025-05-27T20:39:00.579Z;true;SKANDIA;
+BBVA;Transfer, withdraw;COP;100000;100000;Expense;Cash;;2025-05-27T17:52:00.988Z;true;RETIRO BBVA;
+Efectivo;Transfer, withdraw;COP;100000;100000;Income;Cash;;2025-05-27T17:52:00.988Z;true;RETIRO BBVA;
+BBVA;Food & Drinks;COP;72600;72600;Expense;Debit card;almueroz gerar;2025-05-27T17:46:00.537Z;false;CINNAMON;Comida por fuera
+BBVA;Groceries;COP;34756;34756;Expense;Debit card;Comestibles ;2025-05-27T01:26:00.239Z;false;SUPERMERCADO MAS POR MENOS;
+BBVA;Transportation;COP;81000;81000;Expense;Transfer;PASAJE BARRANCABERMEJA - BOGOTA;2025-05-27T01:02:00.283Z;false;COPETRAN ;Transporte
+BBVA;Services;COP;70000;70000;Expense;Transfer;Aseo casa;2025-05-27T01:00:00.075Z;false;ANGIE;
+BBVA;Investments;COP;300000;300000;Expense;Debit card;Abono numeral;2025-05-27T00:54:00.986Z;false;CRISTIAN BALAGUERA;NUBERAL
+BBVA;Groceries;COP;22550;22550;Expense;Debit card;Comestibles;2025-05-27T00:34:00.249Z;false;Estanco tabaco y RON;
+TC BBVA;Telephony, mobile phone;COP;56800;56800;Expense;Credit card;;2025-05-26T18:42:00.000Z;false;COMCEL SA;Suscripciones
+BBVA;Restaurant, fast-food;COP;44000;44000;Expense;Transfer;Almuerzo Angie;2025-05-26T16:27:00.000Z;false;La Rioja Pan Y Café;
+BBVA;Transfer, withdraw;COP;150000;150000;Expense;Transfer;Transferencia;2025-05-26T16:03:00.000Z;true;Nequi;
+BBVA;Life & Entertainment;COP;7029;7029;Income;Debit card;USO PUNTOS;2025-05-26T06:00:00.883Z;false;REINTEGRO BBVA ;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;Bucaramanga - Barrancabermeja;2025-05-25T20:40:00.000Z;false;Copetran;Transporte
+Efectivo;Taxi;COP;10100;10100;Expense;Cash;;2025-05-25T20:35:00.074Z;false;UBER;Transporte
+BBVA;Home, garden;COP;26950;26950;Expense;Debit card;Compra Jarra para Miel;2025-05-25T20:14:00.000Z;false;Ambiente Gourmet;
+BBVA;Home, garden;COP;112375;112375;Expense;Debit card;Compra Cafetera;2025-05-25T20:11:00.000Z;false;Ambiente Gourmet;
+Efectivo;Taxi;COP;7000;7000;Expense;Cash;;2025-05-25T18:58:00.743Z;false;UBER;Transporte
+BBVA;Culture, sport events;COP;22900;22900;Expense;Debit card;Misión Imposible;2025-05-24T22:09:00.000Z;false;Cine Colombia;
+BBVA;Bar, cafe;COP;14900;14900;Expense;Debit card;Café;2025-05-24T21:12:00.000Z;false;Juan Valdez;
+BBVA;Culture, sport events;COP;31000;31000;Expense;Debit card;Cine Mission Imposibe;2025-05-24T21:03:00.000Z;false;Cine Colombia;
+BBVA;Health care, doctor;COP;56900;56900;Expense;Debit card;Medicamento Varises Mariela;2025-05-24T20:52:00.000Z;false;Droguería Alemana;
+BBVA;Restaurant, fast-food;COP;173100;173100;Expense;Debit card;Almuerzo Día de la madre;2025-05-24T18:45:00.000Z;false;BACCA;
+BBVA;Health care, doctor;COP;255000;255000;Expense;Debit card;Regalo día de la Madre;2025-05-24T17:22:00.000Z;false;VARIX CENTER;
+Efectivo;Taxi;COP;10000;10000;Expense;Cash;;2025-05-24T12:34:00.193Z;false;UBER;Transporte
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;Barrancabermeja - Bucaramanga ;2025-05-24T12:21:00.000Z;false;Copetran;Transporte
+BBVA;Food & Drinks;COP;14900;14900;Expense;Debit card;Nevado Cafe;2025-05-24T09:11:00.806Z;false;JUAN VALDEZ;
+BBVA;Transfer, withdraw;COP;400000;400000;Income;Transfer;Retiro;2025-05-23T20:43:00.000Z;true;Skandia;
+Skandia;Transfer, withdraw;COP;400000;400000;Expense;Transfer;Retiro;2025-05-23T20:43:00.000Z;true;Skandia;
+BBVA;Culture, sport events;COP;107900;107900;Expense;Debit card;Cine Lilo Y Stich;2025-05-23T19:31:00.000Z;false;Cinepolis;
+BBVA;Culture, sport events;COP;12000;12000;Expense;Debit card;Cine Lilo Y Stich;2025-05-23T19:09:00.000Z;false;Cinepolis;
+BBVA;Long distance;COP;200000;200000;Income;Transfer;Pago Vuelo BOG-BUC;2025-05-23T18:15:00.000Z;false;Ludwig;
+Efectivo;Taxi;COP;7800;7800;Expense;Cash;;2025-05-22T04:23:00.214Z;false;UBEr;Transporte
+BBVA;Restaurant, fast-food;COP;30000;30000;Expense;Debit card;Comida Post viaje;2025-05-22T02:13:00.000Z;false;Búfalo Sentao;
+BBVA;Restaurant, fast-food;COP;59100;59100;Expense;Debit card;Almuerzo Medellín;2025-05-21T16:37:00.000Z;false;Frisby;
+BBVA;Bar, cafe;COP;143500;143500;Expense;Cash;Merienda y café;2025-05-20T21:50:00.000Z;false;Típica Café;
+Efectivo;Taxi;COP;66200;66200;Expense;Cash;;2025-05-20T19:52:00.625Z;false;UBEr;Transporte
+BBVA;Groceries;COP;30280;30280;Expense;Debit card;Elementos de Aseo;2025-05-20T16:31:00.000Z;false;D1;
+BBVA;Bar, cafe;COP;164501;164501;Expense;Debit card;;2025-05-20T05:55:00.000Z;false;Licores de Medellín;
+BBVA;Food & Drinks;COP;131111;131111;Expense;Debit card;Comida;2025-05-20T00:01:00.926Z;false; Tiradito cocina p;Comida por fuera
+BBVA;Food & Drinks;COP;27535;27535;Expense;Debit card;;2025-05-19T21:16:00.421Z;false; Starbucks santafe;Comida por fuera
+BBVA;Charity, gifts;COP;50000;50000;Expense;Debit card;;2025-05-19T19:25:00.522Z;false;SNEIDER ECHAVEZ;
+BBVA;Life & Entertainment;COP;22200;22200;Expense;Debit card;;2025-05-19T18:21:00.128Z;false;CINECOLOMBIA MEDELLIN;
+Efectivo;Taxi;COP;14400;14400;Expense;Cash;;2025-05-19T13:33:00.935Z;false;UBER;Transporte
+BBVA;Restaurant, fast-food;COP;88000;88000;Expense;Debit card;Desayuno Aeropuerto;2025-05-19T10:16:00.000Z;false;Creps and Waffles;
+BBVA;Food & Drinks;COP;15000;15000;Income;Mobile payment;;2025-05-19T02:52:00.413Z;false;LUDWIG AMADO;Comida por fuera
+Efectivo;Transportation;COP;90000;90000;Expense;Cash;;2025-05-19T02:14:13.471Z;false;Transporte La Macarena;Transporte
+BBVA;Transfer, withdraw;COP;300000;300000;Expense;Cash;;2025-05-19T01:52:00.797Z;true;BBVA;
+Efectivo;Transfer, withdraw;COP;300000;300000;Income;Cash;;2025-05-19T01:52:00.797Z;true;BBVA;
+TC BBVA;Insurances;COP;3900;3900;Expense;Credit card;;2025-05-18T18:54:00.000Z;false;BBVA;SEGUROS
+BBVA;Food & Drinks;COP;30000;30000;Expense;Mobile payment;;2025-05-18T17:03:00.451Z;false;INVERSIONES RUBIALITO;Comida por fuera
+BBVA;Transportation;COP;40000;40000;Expense;Mobile payment;MOVER VUELO AVIANCA;2025-05-18T12:05:00.102Z;false;PRIMO JHON EURI ;
+TC BBVA;Long distance;COP;254060;254060;Expense;Credit card;;2025-05-18T03:22:00.374Z;false;LATAM;Transporte
+BBVA;Charity, gifts;COP;300000;300000;Expense;Cash;;2025-05-17T22:59:00.130Z;false;MARIELA MARTINES;
+BBVA;Long distance;COP;254060;254060;Expense;Web payment;VIAJE MEDELLIN;2025-05-17T15:56:00.285Z;false;LATAM AIRLINES;Transporte
+BBVA;Holiday, trips, hotels;COP;443356;443356;Expense;Web payment;Medellin;2025-05-17T15:41:00.123Z;false;AIRBNB;
+BBVA;Software, apps, games;COP;83900;83900;Expense;Debit card;;2025-05-16T14:45:00.560Z;false;Apple;Suscripciones
+BBVA;Wage, invoices;COP;3427863;3427863;Income;Transfer;Salario PRIMERA QUINCENA MAYO;2025-05-16T01:00:00.096Z;false;Ingenieros Civiles Contratistas SAS;ICC SAS
+TC BBVA;Shopping;COP;124275;124275;Expense;Credit card;;2025-05-13T03:13:00.805Z;false;AMAZON;
+TC BBVA;Long distance;COP;264170;264170;Expense;Credit card;;2025-05-13T03:13:00.115Z;false;AVIANCA;Transporte
+BBVA;Food & Drinks;COP;21200;21200;Expense;Debit card;;2025-05-13T00:25:00.886Z;false;SODEXO;Comida por fuera
+BBVA;Food & Drinks;COP;35000;35000;Income;Debit card;reintegro;2025-05-12T04:57:00.445Z;false;SODEXO;Comida por fuera
+BBVA;Food & Drinks;COP;70000;70000;Expense;Debit card;;2025-05-11T17:54:00.705Z;false;INVERSIONES RUBIALITO;Comida por fuera
+TC BBVA;Transfer, withdraw;COP;300000;300000;Income;Mobile payment;;2025-05-11T17:39:14.505Z;true;BBVA;PAGO TC
+BBVA;Transfer, withdraw;COP;300000;300000;Expense;Mobile payment;;2025-05-11T17:39:14.505Z;true;BBVA;PAGO TC
+BBVA;Food & Drinks;COP;69000;69000;Expense;Debit card;;2025-05-11T02:13:00.458Z;false;SODEXO;Comida por fuera
+TC BBVA;Software, apps, games;COP;58791;58791;Expense;Credit card;;2025-05-10T18:44:00.000Z;false;Adobe;Suscripciones
+BBVA;Charity, gifts;COP;20000;20000;Expense;Debit card;;2025-05-08T16:40:00.675Z;false;CORTE CABELLO;🔥
+BBVA;Life & Entertainment;COP;181000;181000;Expense;Transfer;PAGO BOLETA;2025-05-08T15:58:00.607Z;false;BAD BUNNY;
+BBVA;Food & Drinks;COP;41000;41000;Income;Debit card;;2025-05-07T02:39:00.687Z;false;SODEXO;Comida por fuera
+BBVA;Food & Drinks;COP;67800;67800;Expense;Debit card;;2025-05-07T02:36:00.303Z;false;SODEXO;Comida por fuera
+BBVA;Food & Drinks;COP;19000;19000;Income;Debit card;REINTEGRO;2025-05-06T01:57:00.787Z;false;SODEXO;Comida por fuera
+BBVA;Food & Drinks;COP;90900;90900;Expense;Debit card;;2025-05-06T01:55:00.217Z;false;SODEXO;Comida por fuera
+BBVA;Energy, utilities;COP;358886;358886;Expense;Web payment;Recibo Luz Inscredial;2025-05-05T15:59:00.000Z;false;ESSA;
+BBVA;Food & Drinks;COP;16900;16900;Expense;Transfer;;2025-05-05T02:01:00.823Z;false;SODEXO;Comida por fuera
+BBVA;Food & Drinks;COP;18000;18000;Income;Transfer;;2025-05-03T02:08:00.237Z;false;DEVOLUCION COMIDA;Comida por fuera
+BBVA;Food & Drinks;COP;120200;120200;Expense;Debit card;;2025-05-03T02:06:00.395Z;false;SODEXO;Comida por fuera
+BBVA;Reynera;COP;202728;202728;Expense;Debit card;Comida rheyenra;2025-05-03T00:19:00.673Z;false;LAIKA;
+BBVA;Others;COP;593334.6800000002;593334.6800000002;Expense;Transfer;;2025-05-02T16:47:00.291Z;false;BBVA;PAGO TC
+TC BBVA;Others;COP;593334.6800000002;593334.6800000002;Income;Transfer;;2025-05-02T16:47:00.291Z;false;BBVA;PAGO TC
+BBVA;Health care, doctor;COP;106199;106199;Expense;Debit card;PLAN MEDICINA;2025-05-02T16:08:00.000Z;false;EPS COLSANITAS;
+BBVA;Missing;COP;416494.69;416494.69;Income;Voucher;AJUSTE CUENTA OK;2025-05-01T18:15:16.763Z;false;BBVA;
+Efectivo;Others;COP;350000;350000;Income;Cash;;2025-05-01T17:42:00.754Z;false;RETIRO BBVA;
+BBVA;Others;COP;350000;350000;Expense;Cash;;2025-05-01T17:42:00.754Z;false;RETIRO BBVA;
+BBVA;Books, audio, subscriptions;COP;85000;85000;Expense;Transfer;PAGO SUSCRIPCION;2025-05-01T14:51:00.156Z;false;OSCAR CONDE;
+BBVA;Education, development;COP;1140000;1140000;Expense;Transfer;Curso CAFE;2025-05-01T14:20:00.024Z;false;CAMARA DE COMERCIO BUCARAMAGA;
+BBVA;Groceries;COP;97526;97526;Expense;Debit card;Comestibles;2025-04-29T15:08:00.431Z;false;SUPERMERCADO MAS POR MENOS ;
+TC BBVA;Telephony, mobile phone;COP;56800;56800;Expense;Credit card;;2025-04-28T18:54:00.000Z;false;COMCEL SA;Suscripciones
+Efectivo;Transportation;COP;28000;28000;Expense;Cash;Bucaramanga - Barrancabermeja;2025-04-27T01:30:00.000Z;false;Copetran;Transporte
+Efectivo;Taxi;COP;15400;15400;Expense;Cash;;2025-04-26T18:58:00.127Z;false;UBER;Transporte
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;Bucaramanga - Barrancabermeja;2025-04-25T13:15:00.000Z;false;Copetran;Transporte
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;BUCARAMANGA - BARRANCA;2025-04-22T12:46:00.448Z;false;COPETRAN;Transporte
+Efectivo;Transportation;COP;108000;108000;Expense;Cash;;2025-04-22T01:00:00.900Z;false;Transporte La Macarena;Transporte
+BBVA;Health care, doctor;COP;106199;106199;Expense;Debit card;PLAN MEDICINA;2025-04-21T16:09:00.000Z;false;EPS COLSANITAS;
+TC BBVA;Insurances;COP;3900;3900;Expense;Credit card;;2025-04-18T18:54:00.000Z;false;BBVA;SEGUROS
+BBVA;Software, apps, games;COP;0.01;0.01;Expense;Debit card;;2025-04-16T18:18:00.000Z;false;Apple;
+TC BBVA;Software, apps, games;COP;39183;39183;Expense;Credit card;;2025-04-14T18:53:00.000Z;false;Adobe;Suscripciones
+BBVA;Groceries;COP;35850;35850;Expense;Debit card;Pan - Sanduches para llevar;2025-04-08T23:00:00.000Z;false;Mas X Menos;
+BBVA;Shopping;COP;149800;149800;Expense;Debit card;Bolsos para Empresa - Uso personal ;2025-04-08T22:45:00.000Z;false;Totto Barrancabermeja;
+BBVA;Bar, cafe;COP;22400;22400;Expense;Debit card;Helados;2025-04-08T19:30:00.000Z;false;Mimos;
+BBVA;Food & Drinks;COP;22500;22500;Expense;Debit card;Vitafer Empresa;2025-04-08T19:30:00.000Z;false;Tabaco & Ron;
+BBVA;Restaurant, fast-food;COP;64000;64000;Expense;Debit card;HamburguesasComida;2025-04-08T00:15:00.000Z;false;Bufalos Sentado ;
+BBVA;Drug-store, chemist;COP;13000;13000;Expense;Debit card;Medicamentos Alergia;2025-04-07T13:30:00.000Z;false;DROGAS LA REBAJA;
+BBVA;Drug-store, chemist;COP;10850;10850;Expense;Debit card;Medicamentos Alergia;2025-04-07T05:45:00.000Z;false;FARMANORTE ;
+BBVA;Fuel;COP;20010;20010;Expense;Debit card;Gasolina MOTO;2025-04-06T03:48:00.000Z;false;EDS TRANSPIEDECUESTA;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;BCA-BUG;2025-04-05T11:00:00.000Z;false;Copetran;Transporte
+Efectivo;Wage, invoices;COP;110000;110000;Income;Cash;;2025-04-05T10:47:22.450Z;false;Víctor Domínguez;
+Efectivo;Taxi;COP;8000;8000;Expense;Cash;Casa - Copetran BCA;2025-04-05T10:35:00.000Z;false;Indriver;Transporte
+Efectivo;Groceries;COP;50000;50000;Expense;Cash;Mercado Dieta Bayter -Proteína;2025-04-03T17:28:00.000Z;false;Más por menos;
+BBVA;Groceries;COP;132848;132848;Expense;Debit card;Mercado Dieta Bayter;2025-04-03T16:43:00.000Z;false;Más por menos;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;Bucaramanga Barranca;2025-04-02T17:00:00.000Z;false;Copetran;Transporte
+BBVA;Energy, utilities;COP;322016;322016;Expense;Web payment;Recibo Luz Inscredial;2025-04-02T16:00:00.000Z;false;ESSA;
+Efectivo;Transportation;COP;93000;93000;Expense;Cash;Bogota - Bucaramanga;2025-04-02T06:00:00.000Z;false;Copetran;Transporte
+Efectivo;Transportation;COP;90000;90000;Expense;Cash;PASAJE PUERTO GAITAN - BOGOTA;2025-04-01T20:50:00.000Z;false;FLOTA LA MACARENA;Transporte
+BBVA;Lending, renting;COP;3166770;3166770;Income;Transfer;Salario 2da Quinceda  Marzo;2025-03-31T22:00:00.000Z;false;Ingenieros Civiles Contratistas SAS;
+TC BBVA;Telephony, mobile phone;COP;56800;56800;Expense;Credit card;;2025-03-28T18:54:00.000Z;false;COMCEL SA;Suscripciones
+Efectivo;Groceries;COP;38630;38630;Expense;Cash;Insumos para turno, Avena, frutos secos;2025-03-26T15:52:00.000Z;false;D1 Gaitan;
+Efectivo;Transportation;COP;90000;90000;Expense;Cash;Bogota - Gaitan;2025-03-26T06:50:00.000Z;false;La Macarena;Transporte
+BBVA;Bar, cafe;COP;11600;11600;Expense;Debit card;Helados;2025-03-24T21:15:00.000Z;false;Mimos;
+BBVA;Bar, cafe;COP;72300;72300;Expense;Debit card;Vino Cumpleaños Víctor;2025-03-23T22:26:00.000Z;false;Tabaco y Ron;
+BBVA;Gifts, joy;COP;104000;104000;Expense;Debit card;Cumpleaños Víctor;2025-03-23T22:18:00.000Z;false;Dollar City;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;Bucaramanga Barranca;2025-03-22T23:30:00.000Z;false;Copetran;Transporte
+TC NU;Clothes & Footwear;COP;87450;87450;Expense;Credit card;;2025-03-22T21:44:00.250Z;false;T 137 ss;
+BBVA;Food & Drinks;COP;43200;43200;Expense;Debit card;Helados;2025-03-22T18:08:00.000Z;false;Mimos Piedecuesta;
+BBVA;Health and beauty;COP;137600;137600;Expense;Debit card;Bloqueador Isdin Barra y Cicaclast Baume B5;2025-03-22T17:06:00.000Z;false;Medipiel;Skincare
+Efectivo;Taxi;COP;8000;8000;Expense;Cash;Casa - Terminal;2025-03-22T11:39:48.080Z;false;Indriver;Transporte
+TC NU;Food & Drinks;COP;101174;101174;Expense;Credit card;;2025-03-22T10:10:00.291Z;false;CAMACHOS;Comida por fuera
+Efectivo;Lottery, gambling;COP;20000;20000;Expense;Transfer;Rifa;2025-03-21T23:18:20.018Z;false;Angie;
+BBVA;Transportation;COP;74700;74700;Expense;Transfer;BARRANCA - BOGOTA;2025-03-21T21:45:00.000Z;false;COOPETRAN;Transporte
+BBVA;Transportation;COP;33000;33000;Expense;Transfer;BARRANCA - BUCARAMANGA;2025-03-21T21:30:00.000Z;false;COPETRAN;Transporte
+Efectivo;Health care, doctor;COP;19200;19200;Expense;Cash;EXAMENES ENDOCRINO;2025-03-21T12:45:00.000Z;false;IDIME;Salud
+Efectivo;Health care, doctor;COP;19200;19200;Expense;Cash;EXAMENES CIRUGIA GENERAL;2025-03-21T12:45:00.000Z;false;IDIME;Salud
+BBVA;Groceries;COP;95048;95048;Expense;Debit card;COMIDA SUPERMERCADO;2025-03-20T18:00:00.000Z;false;MAS POR MENOS;
+Efectivo;Health care, doctor;COP;19200;19200;Expense;Cash;COPAGO CIRUGIA GENERLA;2025-03-20T12:17:00.000Z;false;IDIME ;Salud
+BBVA;Restaurant, fast-food;COP;51000;51000;Expense;Debit card;Comida VIC;2025-03-19T23:15:00.000Z;false;BUFALO SENTAO;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;BUCARAMANGA - BARRANCA;2025-03-19T21:15:00.000Z;false;COOPETRAN;Transporte
+Efectivo;Taxi;COP;16000;16000;Expense;Cash;Aeropuerto Buc-Girón;2025-03-19T21:01:46.182Z;false;TAXI;Transporte
+BBVA;Transfer, withdraw;COP;50000;50000;Expense;Cash;;2025-03-16T12:30:16.052Z;true;BBVA;🔥
+TC BBVA;Transfer, withdraw;COP;50000;50000;Income;Cash;;2025-03-16T12:30:16.052Z;true;BBVA;🔥
+BBVA;Software, apps, games;COP;83900;83900;Expense;Debit card;;2025-03-16T11:45:08.519Z;false;Apple;
+BBVA;Charity, gifts;COP;20000;20000;Expense;Transfer;;2025-03-15T17:23:41.739Z;false;Sneider;
+BBVA;Transfer, withdraw;COP;50000;50000;Expense;Cash;Abono;2025-03-15T11:47:34.471Z;true;BBVA;🔥
+TC BBVA;Transfer, withdraw;COP;50000;50000;Income;Cash;Abono;2025-03-15T11:47:34.471Z;true;BBVA;🔥
+BBVA;Restaurant, fast-food;COP;36000;36000;Income;Cash;Reintegro comida;2025-03-15T02:05:00.000Z;false;Jhon Díaz;
+BBVA;Restaurant, fast-food;COP;108100;108100;Expense;Mobile payment;;2025-03-15T02:04:00.000Z;false;Sodexo;
+BBVA;Loans, interests;COP;847000;847000;Expense;Transfer;Pago JUST;2025-03-14T21:50:51.622Z;false;Víctor Domínguez ;
+TC NU;Transfer, withdraw;COP;243689.51;243689.51;Income;Cash;Pago TC;2025-03-14T21:31:00.000Z;true;NU;
+BBVA;Transfer, withdraw;COP;243689.51;243689.51;Expense;Cash;Pago TC;2025-03-14T21:31:00.000Z;true;NU;
+NU CUENTA AHORROS;Missing;COP;5400.64;5400.64;Income;Cash;;2025-03-14T21:15:00.000Z;false;AJUSTE;
+Efectivo;Missing;COP;141800;141800;Income;Cash;;2025-03-14T21:15:00.000Z;false;AJUSTE;
+Efectivo;Missing;COP;149000;149000;Income;Cash;;2025-03-14T21:15:00.000Z;false;AJUSTE;
+NU CAJITAS;Missing;COP;646010.25;646010.25;Income;Cash;;2025-03-14T21:15:00.000Z;false;AJUSTE;
+TC BBVA;Missing;COP;436567.54;436567.54;Expense;Cash;;2025-03-14T21:00:00.000Z;false;AJUSTE;
+BBVA;Wage, invoices;COP;2835394;2835394;Income;Transfer;1ra Quincena Marzo;2025-03-14T21:00:00.000Z;false;ICC SAS;ICC SAS
+BBVA;Missing;COP;1347842.46;1347842.46;Expense;Cash;;2025-03-14T21:00:00.000Z;false;AJUSTE;
+TC BBVA;Software, apps, games;COP;39183;39183;Expense;Credit card;;2025-03-14T18:53:00.000Z;false;Adobe;Suscripciones
+Efectivo;Restaurant, fast-food;COP;36000;36000;Expense;Cash;Desayuno;2025-02-28T14:32:06.243Z;false;Terminal Santa Martha;VIAJE SANTA MARTA
+Efectivo;Holiday, trips, hotels;COP;4000;4000;Expense;Cash;Servicio Baño;2025-02-28T14:25:26.692Z;false;Terminal Santa Marta;VIAJE SANTA MARTA
+Efectivo;Transportation;COP;90000;90000;Expense;Cash;Bogotá Puerto Gaitán;2025-02-12T21:48:00.000Z;false;La Macarena;Transporte
+BBVA;Health care, doctor;COP;19200;19200;Expense;Debit card;Cita medicina general;2025-02-05T18:45:37.118Z;false;SANITAS;Salud
+BBVA;Wage, invoices;COP;733921;733921;Income;Transfer;Intereses Cesantías 2024;2025-01-31T20:38:00.000Z;false;ICC SAS;ICC SAS
+BBVA;Dues & grants;COP;300000;300000;Income;Transfer;1RA QUINCENA ENERO;2025-01-31T20:38:00.000Z;false;SKANDIA;ICC SAS
+TC NU;Books, audio, subscriptions;COP;3100;3100;Expense;Credit card;;2025-01-31T13:18:00.273Z;false;DLOCAL;
+TC BBVA;Transfer, withdraw;COP;782730.47;782730.47;Income;Transfer;Pago Cuota Enero;2025-01-30T21:27:28.038Z;true;BBVA;
+BBVA;Transfer, withdraw;COP;782730.47;782730.47;Expense;Transfer;Pago Cuota Enero;2025-01-30T21:27:28.038Z;true;BBVA;
+TC BBVA;Loans, interests;COP;84843;84843;Expense;Credit card;CARGO INTERESES MENSUALES TC;2025-01-30T21:26:25.706Z;false;BBVA;
+BBVA;Charity, gifts;COP;400000;400000;Expense;Cash;Efectivo;2025-01-30T19:17:00.000Z;false;Mariela Martínez;
+BBVA;Holiday, trips, hotels;COP;1440000;1440000;Expense;Cash;Hotel On Vacation;2025-01-30T19:14:00.000Z;false;ON VACATION;VIAJE SANTA MARTA
+BBVA;Wage, invoices;COP;2610095;2610095;Income;Cash;1ra Quincena Enero 2025;2025-01-30T17:59:00.000Z;false;ICC SAS;ICC SAS
+BBVA;Wage, invoices;COP;237112;237112;Income;Cash;Ajuste Aumento Salarial;2025-01-30T17:59:00.000Z;false;ICC SAS;ICC SAS
+TC BBVA;Telephony, mobile phone;COP;56800;56800;Expense;Credit card;;2025-01-28T04:20:00.000Z;false;COMCEL SA;Suscripciones
+BBVA;Charity, gifts;COP;140000;140000;Expense;Transfer;Orquídeas Cumpleaños Madre;2025-01-23T18:59:00.000Z;false;Orquídeas Guadalupe;
+Efectivo;Transportation;COP;85000;85000;Expense;Cash;Bogotá Puerto Gaitán;2025-01-22T21:47:00.000Z;false;La Macarena;Transporte
+Efectivo;Transportation;COP;96000;96000;Expense;Cash;Barranca - Bogotá;2025-01-21T21:49:00.000Z;false;Copetran;Transporte
+TC NU;Books, audio, subscriptions;COP;11900;11900;Expense;Credit card;;2025-01-20T12:56:00.185Z;false;GOOGLE;Suscripciones
+Efectivo;Taxi;COP;10000;10000;Expense;Cash;Piedecuesta - Caracoli;2025-01-16T21:41:59.499Z;false;Taxi;
+Efectivo;Taxi;COP;8000;8000;Expense;Cash;Casa - Terapia;2025-01-16T20:36:31.413Z;false;Taxi;
+BBVA;Clothes & Footwear;COP;245000;245000;Expense;Debit card;Chaqueta TRAVEL;2025-01-16T16:35:00.000Z;false;TRAVEL;
+TC NU;Groceries;COP;44500;44500;Expense;Credit card;;2025-01-15T21:21:00.831Z;false;DEJAMU;
+Efectivo;Public transport;COP;2800;2800;Expense;Cash;Cita SIES - PIEDECUESTA;2025-01-15T13:57:19.967Z;false;Metroline;
+TC BBVA;Software, apps, games;COP;39183;39183;Expense;Credit card;;2025-01-11T01:27:00.000Z;false;Adobe;Suscripciones
+TC BBVA;Charity, gifts;COP;134405;134405;Expense;Cash;Regalo María Paula;2025-01-05T03:43:00.000Z;false;Amazon;
+TC BBVA;Insurances;COP;3900;3900;Expense;Credit card;;2025-01-05T02:44:00.000Z;false;BBVA;
+Efectivo;Missing;COP;157900;157900;Expense;Cash;AJUSTE CUENTA;2025-01-04T20:30:00.000Z;false;SIN REGISTRO;
+BBVA;Missing;COP;28;28;Expense;Cash;AJUSTE;2025-01-04T20:30:00.000Z;false;AJUSTE;
+BBVA;Reynera;COP;175150;175150;Expense;Debit card;Comida Rheynera Enero;2025-01-04T19:02:00.000Z;false;Laika;
+BBVA;Charity, gifts;COP;400000;400000;Expense;Cash;1 Quincena Enero;2025-01-04T18:20:00.000Z;false;Mariela Martínez;
+BBVA;Transfer, withdraw;COP;150000;150000;Expense;Transfer;ABONO TC;2025-01-04T16:30:00.000Z;true;ABONO TC;
+TC BBVA;Transfer, withdraw;COP;150000;150000;Income;Transfer;ABONO TC;2025-01-04T16:30:00.000Z;true;ABONO TC;
+BBVA;Energy, utilities;COP;340048;340048;Expense;Web payment;Recibo Luz Enero 2025;2025-01-04T16:07:00.000Z;false;ESSA;
+TC BBVA;Charity, gifts;COP;143237;143237;Expense;Credit card;Regalo Nelson Navidad;2025-01-03T20:53:00.000Z;false;Amazon;
+Efectivo;Restaurant, fast-food;COP;6000;6000;Expense;Cash;REFRIGERIO - CARNE ASADA;2025-01-03T14:00:00.000Z;false;CARNE LEONARDO PROGRAMADOR;
+NU CUENTA AHORROS;Taxes;COP;420;420;Expense;Debit card;Pago TC;2025-01-02T18:45:09.293Z;false;4x1000;
+TC NU;Transfer, withdraw;COP;105000;105000;Income;Cash;Abono a Capital;2025-01-02T18:42:00.000Z;true;BBVA;
+NU CUENTA AHORROS;Transfer, withdraw;COP;105000;105000;Expense;Cash;Abono a Capital;2025-01-02T18:42:00.000Z;true;BBVA;
+NU CUENTA AHORROS;Transfer, withdraw;COP;400000;400000;Expense;Transfer;Ahorro;2025-01-02T18:41:00.000Z;true;AHORRO;
+NU CAJITAS;Transfer, withdraw;COP;400000;400000;Income;Transfer;Ahorro;2025-01-02T18:41:00.000Z;true;AHORRO;
+NU CUENTA AHORROS;Transfer, withdraw;COP;500000;500000;Income;Transfer;BBVA - NU;2025-01-02T18:39:32.399Z;true;BBVA;
+BBVA;Transfer, withdraw;COP;500000;500000;Expense;Transfer;BBVA - NU;2025-01-02T18:39:32.399Z;true;BBVA;
+NU CAJITAS;Financial investments;COP;6312.81;6312.81;Income;Transfer;Intereses Cajitas;2025-01-02T18:30:00.000Z;false;NU BANK;
+TC NU;Charges, Fees;COP;2465.59;2465.59;Expense;Credit card;PAGO INTERESES TC NU;2025-01-02T18:15:00.000Z;false;INTERESES NU;
+TC BBVA;Loans, interests;COP;39643.5;39643.5;Expense;Credit card;CARGO INTERESES MENSUALES TC;2025-01-02T15:45:00.000Z;false;BBVA;
+BBVA;Missing;COP;274;274;Income;Cash;AJUSTE CUENTA;2025-01-02T15:15:00.000Z;false;AJUSTE ;
+NU CAJITAS;Transfer, withdraw;COP;210000;210000;Expense;Cash;CUENTAS NU;2025-01-02T13:51:00.000Z;true;CUENTA NU;
+NU CUENTA AHORROS;Transfer, withdraw;COP;210000;210000;Income;Cash;CUENTAS NU;2025-01-02T13:51:00.000Z;true;CUENTA NU;
+BBVA;Food & Drinks;COP;60300;60300;Expense;Transfer;HELADO VICTOR;2025-01-01T20:17:00.000Z;false;RAPPI;
+Efectivo;Dues & grants;COP;92000;92000;Income;Cash;Compra Licor 🥃, favor Tranferencia;2025-01-01T13:35:48.546Z;false;Jhon Díaz;
+Efectivo;Dues & grants;COP;62000;62000;Income;Cash;Compra Licor 🥃;2025-01-01T13:30:23.293Z;false;Andres Escobar;
+BBVA;Bar, cafe;COP;100000;100000;Expense;Mobile payment;Compra Cerveza 31 Dic;2025-01-01T02:06:00.000Z;false;Puerto Gaitán;
+Efectivo;Restaurant, fast-food;COP;16000;16000;Expense;Cash;Desayuno Viaje GAITAN - RUBIALES;2024-12-31T11:00:00.000Z;false;RESTAURANTE GUADALUPE;
+Efectivo;Holiday, trips, hotels;COP;90000;90000;Expense;Cash;HOTEL NOCHE PUERTO GAITAN;2024-12-31T00:45:00.000Z;false;HOTEL CRISTAL CONFORT S.A.S;
+BBVA;Bar, cafe;COP;208000;208000;Expense;Mobile payment;Compra Wisky 31 Dic;2024-12-31T00:44:00.000Z;false;Puerto Gaitán;
+Efectivo;Restaurant, fast-food;COP;36500;36500;Expense;Cash;Comida Puerto Gaitán;2024-12-31T00:30:00.000Z;false;HAMBURGUESAS LLANO GRANDE ;
+BBVA;Transfer, withdraw;COP;232211.14;232211.14;Expense;Cash;Pago cuota;2024-12-30T23:04:00.000Z;true;BBVA;
+TC BBVA;Transfer, withdraw;COP;232211.14;232211.14;Income;Cash;Pago cuota;2024-12-30T23:04:00.000Z;true;BBVA;
+Efectivo;Transfer, withdraw;COP;200800;200800;Income;Cash;RETIRO TERMINAL BOGOTA;2024-12-30T16:45:00.000Z;true;RETIRO ;
+Efectivo;Transportation;COP;86000;86000;Expense;Cash;PASAJE BOGOTA - PUERTO GAITAN;2024-12-30T16:45:00.000Z;false;FLOTA LA MACARENA;
+NU CUENTA AHORROS;Transfer, withdraw;COP;200000;200000;Expense;Transfer;;2024-12-30T16:00:00.000Z;true;RETIRO AHORRO NU;
+BBVA;Wage, invoices;COP;100000;100000;Income;Transfer;PAGO COMPUTADOR;2024-12-30T13:55:00.000Z;false;ICC SAS;
+BBVA;Wage, invoices;COP;2585137;2585137;Income;Transfer;PRIMA SEGUNDO SEMESTRE;2024-12-30T13:54:00.000Z;false;ICC SAS;
+NU CUENTA AHORROS;Taxes;COP;800;800;Expense;Debit card;Transferencia a Nequi;2024-12-30T13:00:00.000Z;false;4x1000;
+TC NU;Restaurant, fast-food;COP;16900;16900;Expense;Credit card;Frappe de Mango ;2024-12-30T12:19:00.000Z;false;Cafe Juan Valdez;
+Efectivo;Restaurant, fast-food;COP;17500;17500;Expense;Cash;Pizza;2024-12-30T00:50:54.896Z;false;Esquina Hospital;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;BUCARAMANGA - BARRANCABERMEJA;2024-12-29T21:30:00.000Z;false;COPETRAN;
+Efectivo;Taxi;COP;10000;10000;Expense;Cash;CACIQUE - TERMINAL;2024-12-29T21:00:00.000Z;false;TAXI;
+TC NU;Food & Drinks;COP;16515;16515;Expense;Credit card;Agua avena;2024-12-29T20:18:36.925Z;false;Éxito Oriente;
+TC NU;Restaurant, fast-food;COP;86600;86600;Expense;Credit card;Almuerzo Con Madre;2024-12-29T20:15:00.000Z;false;Camachos S Cacique;
+Efectivo;Restaurant, fast-food;COP;7800;7800;Expense;Cash;Helado mimoso;2024-12-29T18:43:46.484Z;false;Mimos;
+TC NU;Restaurant, fast-food;COP;11800;11800;Expense;Credit card;Helado;2024-12-29T18:38:02.281Z;false;Creps And Waffles;
+Efectivo;Taxi;COP;10000;10000;Expense;Cash;Terminal - Cacique;2024-12-29T17:20:08.339Z;false;TAXI;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;PASAJE BARRANCA - BUCARAMANGA ;2024-12-29T14:26:00.000Z;false;Cooperativa Santandereana De Transportadores;
+TC NU;Stationery, tools;COP;37350;37350;Expense;Credit card;Tinta pluma, Agenda, Papeleria para Trabajo;2024-12-28T14:30:00.000Z;false;Distribuidora El Hueco;
+Efectivo;Transfer, withdraw;COP;200000;200000;Income;Cash;Retiro Efectivo;2024-12-28T12:21:00.000Z;true;BBVA;
+BBVA;Transfer, withdraw;COP;200000;200000;Expense;Cash;Retiro Efectivo;2024-12-28T12:21:00.000Z;true;BBVA;
+TC BBVA;Transfer, withdraw;COP;200000;200000;Expense;Cash;Avance TV;2024-12-28T11:52:00.000Z;true;BBVA;
+BBVA;Transfer, withdraw;COP;200000;200000;Income;Cash;Avance TV;2024-12-28T11:52:00.000Z;true;BBVA;
+TC NU;Restaurant, fast-food;COP;50000;50000;Expense;Cash;Alistas - Comida ;2024-12-27T23:30:00.000Z;false;MARAVILLAS DEL CAFE ;
+TC NU;Restaurant, fast-food;COP;18800;18800;Expense;Credit card;HELADO;2024-12-27T23:02:00.000Z;false;MIMOS BARRANCABERMEJA;
+TC NU;Drug-store, chemist;COP;33820;33820;Expense;Credit card;COMPRA CEPILLO DE DIENTES;2024-12-27T22:39:00.000Z;false;CRUZ VERDE;
+Efectivo;Transportation;COP;62000;62000;Expense;Cash;Pasajes Bucara - Barranca  Mariela - Jeiksson;2024-12-27T01:30:00.000Z;false;COOPETRAN;
+Efectivo;Taxi;COP;8600;8600;Expense;Cash;Stiven - Terminal;2024-12-26T23:25:00.000Z;false;UBER;
+TC BBVA;Restaurant, fast-food;COP;59000;59000;Expense;Credit card;Pizza Stiven;2024-12-26T22:08:00.000Z;false;ZIRUS PIZZA;
+TC BBVA;Telephony, mobile phone;COP;56800;56800;Expense;Credit card;Plan Celular;2024-12-26T20:58:00.000Z;false;CLARO;
+Efectivo;Taxi;COP;7000;7000;Expense;Cash;PIEDECUESTA - STIVEN;2024-12-26T20:30:00.000Z;false;TAXI;
+Efectivo;Charity, gifts;COP;70000;70000;Expense;Cash;;2024-12-26T20:15:00.000Z;false;MARIELA MARTINEZ;
+Efectivo;Transfer, withdraw;COP;100000;100000;Income;Cash;Estiro Barrancabermeja;2024-12-26T12:48:00.000Z;true;BBVA;
+BBVA;Transfer, withdraw;COP;100000;100000;Expense;Cash;Estiro Barrancabermeja;2024-12-26T12:48:00.000Z;true;BBVA;
+BBVA;Services;COP;6750;6750;Expense;Mobile payment;Recibo Gas Piedecuesta;2024-12-26T10:22:00.000Z;false;Gas Oriente;
+BBVA;Food & Drinks;COP;106090;106090;Expense;Cash;Compra Comida Finca 24 DIC;2024-12-24T15:00:00.000Z;false;MAS X MENOS;
+Efectivo;Charity, gifts;COP;50000;50000;Expense;Cash;REGALO NONA;2024-12-24T15:00:00.000Z;false;NONA;
+Efectivo;Transfer, withdraw;COP;400000;400000;Income;Cash;RETIRO EN EFECTIVO PIEDECUESTA 200.000x2;2024-12-24T14:24:00.000Z;true;BBVA;
+BBVA;Transfer, withdraw;COP;400000;400000;Expense;Cash;RETIRO EN EFECTIVO PIEDECUESTA 200.000x2;2024-12-24T14:24:00.000Z;true;BBVA;
+Efectivo;Taxi;COP;11300;11300;Expense;Cash;Terminal - Piedecuesta;2024-12-24T13:51:00.000Z;false;UBER;
+Efectivo;Charity, gifts;COP;230000;230000;Expense;Cash;Regalo no no Mariluz Nono;2024-12-24T13:00:00.000Z;false;CAMISAS;
+BBVA;Gifts, joy;COP;250000;250000;Expense;Debit card;REGALOS NAVIDAD 24 DIC;2024-12-24T00:57:00.000Z;false;MARIELA MARTINEZ;
+BBVA;Restaurant, fast-food;COP;62800;62800;Expense;Transfer;Comida;2024-12-24T00:56:00.000Z;false;Don Lucho Lechoneria;
+BBVA;Drug-store, chemist;COP;40800;40800;Expense;Cash;Suero y Bonfiest;2024-12-23T20:40:00.000Z;false;Drogueria alemana;
+BBVA;Dues & grants;COP;300000;300000;Income;Transfer;2DA QUINCENA DICIEMBRE;2024-12-23T19:00:00.000Z;false;SKANDIA;
+BBVA;Gifts, joy;COP;400000;400000;Expense;Debit card;REGALOS NAVIDAD 24 DIC;2024-12-23T18:00:00.000Z;false;MARIELA MARTINEZ;
+Efectivo;Transportation;COP;30000;30000;Expense;Cash;PASAJE BUCARAMANGA - BARRANCA;2024-12-23T14:00:00.000Z;false;Cooperativa Santandereana De Transportadores;
+TC BBVA;Restaurant, fast-food;COP;8500;8500;Expense;Credit card;Avena;2024-12-23T13:44:00.000Z;false;AVIANCA;
+Efectivo;Taxi;COP;14000;14000;Expense;Cash;COLECTIVO AEROPUERTO BUCARAMANGA - GIRON ;2024-12-23T13:30:00.000Z;false;TAXI;
+BBVA;Taxi;COP;15000;15000;Expense;Mobile payment;TERMINAL - AEROPUERTO;2024-12-23T08:50:00.000Z;false;TAXI;
+Efectivo;Transportation;COP;85000;85000;Expense;Cash;PASAJE PUERTO GAITAN - BOGOTA;2024-12-23T03:00:00.000Z;false;FLOTA LA MACARENA;
+Efectivo;Transfer, withdraw;COP;200800;200800;Income;Cash;RETIRO CAJERO PUERTO GAITAN;2024-12-23T01:00:00.000Z;true;RETIRO CAJERO PUERTO GAITAN;
+BBVA;Restaurant, fast-food;COP;113000;113000;Expense;Mobile payment;Cena Navidad GRUPO GYM;2024-12-22T02:07:00.000Z;false;Retail sodexo eco;
+BBVA;Software, apps, games;COP;100000;100000;Expense;Mobile payment;Suscripción YouTube +, Disney;2024-12-21T13:24:54.109Z;false;Oscar Conder;Suscripciones
+BBVA;Restaurant, fast-food;COP;60000;60000;Expense;Cash;Pago Nelson Sanduches novena y Talcos;2024-12-21T13:22:19.757Z;false;Nelson Mosquera;
+TC BBVA;Transfer, withdraw;COP;400000;400000;Income;Transfer;Pago cuota;2024-12-21T13:19:00.000Z;true;BBVA;
+BBVA;Transfer, withdraw;COP;400000;400000;Expense;Transfer;Pago cuota;2024-12-21T13:19:00.000Z;true;BBVA;
+BBVA;Loans, interests;COP;300000;300000;Expense;Cash;Pago TC Mariela Bancolombia;2024-12-21T13:12:48.991Z;false;Bancolombia;
+BBVA;Clothes & Footwear;COP;170000;170000;Expense;Transfer;Compra Ludwig;2024-12-20T15:32:28.162Z;false;Ludwig Amazon;
+NU CAJITAS;Financial investments;COP;1886.72;1886.72;Income;Web payment;INTERESES;2024-12-20T15:15:00.000Z;false;NU;
+BBVA;Transfer, withdraw;COP;800000;800000;Expense;Transfer;AHORROS;2024-12-20T15:15:00.000Z;true;NU;
+NU CUENTA AHORROS;Transfer, withdraw;COP;800000;800000;Income;Transfer;AHORROS;2024-12-20T15:15:00.000Z;true;NU;
+NU CAJITAS;Transfer, withdraw;COP;800000;800000;Income;Transfer;AHORROS;2024-12-20T15:15:00.000Z;true;NU;
+NU CUENTA AHORROS;Transfer, withdraw;COP;800000;800000;Expense;Transfer;AHORROS;2024-12-20T15:15:00.000Z;true;NU;
+TC NU;Transfer, withdraw;COP;158015.59;158015.59;Income;Transfer;NU;2024-12-20T15:14:02.202Z;true;Pago TC;
+BBVA;Transfer, withdraw;COP;158015.59;158015.59;Expense;Transfer;NU;2024-12-20T15:14:02.202Z;true;Pago TC;
+TC NU;Software, apps, games;COP;11900;11900;Expense;Credit card;;2024-12-20T15:09:37.481Z;false;Google;Suscripciones
+TC BBVA;Gifts, joy;COP;123564;123564;Expense;Credit card;REGALO INTERCAMBIO JULY ;2024-12-20T14:15:00.000Z;false;AMAZON;
+BBVA;Long distance;COP;186790;186790;Expense;Debit card;"27GBKZ
+Bogotá a Bucaramanga
+Martes, 14 Ene. 2025";2024-12-20T04:00:00.000Z;false;AVIANCA;
+BBVA;Long distance;COP;179060;179060;Expense;Debit card;"27DGFQ
+Bogotá a Barrancabermeja
+ Miércoles, 26 Feb. 2025";2024-12-20T03:45:00.000Z;false;AVIANCA;
+BBVA;Long distance;COP;167160;167160;Expense;Debit card;"27CVP9	
+Bogotá a Barrancabermeja
+Miércoles, 05 Feb. 2025
+";2024-12-20T03:30:00.000Z;false;AVIANCA;
+BBVA;Long distance;COP;155960;155960;Expense;Debit card;"27EN6E
+Barrancabermeja a Bogotá
+ Martes, 11 Feb. 2025";2024-12-20T03:30:00.000Z;false;AVIANCA;
+BBVA;Gifts, joy;COP;258700;258700;Expense;Debit card;Regalo Victor;2024-12-19T19:15:00.000Z;false;NESSPRESO;
+TC BBVA;Gifts, joy;COP;132437;132437;Expense;Credit card;REGALO INTERCAMBIO ALEX;2024-12-19T17:00:00.000Z;false;AMAZON;
+BBVA;Wage, invoices;COP;193600;193600;Income;Transfer;BONO NAVIDEÑO;2024-12-19T14:45:00.000Z;false;ICC SAS;
+BBVA;Wage, invoices;COP;3090309;3090309;Income;Transfer;PRIMA SEGUNDO SEMESTRE;2024-12-19T14:45:00.000Z;false;ICC SAS;
+BBVA;Housing;COP;200000;200000;Expense;Debit card;Retiro Efectivo ;2024-12-16T16:00:00.000Z;false;MARIELA MARTINEZ;
+BBVA;Software, apps, games;COP;28900;28900;Expense;Debit card;Suscripción ;2024-12-16T14:45:00.000Z;false;MUBI;Suscripciones
+BBVA;Software, apps, games;COP;83900;83900;Expense;Debit card;APPLE + ;2024-12-16T14:45:00.000Z;false;Apple ;Suscripciones
+BBVA;Transfer, withdraw;COP;200000;200000;Expense;Debit card;Pago TC;2024-12-16T02:34:15.637Z;true;;
+TC BBVA;Transfer, withdraw;COP;200000;200000;Income;Debit card;Pago TC;2024-12-16T02:34:15.637Z;true;;
+TC BBVA;Software, apps, games;COP;39183;39183;Expense;Credit card;;2024-12-14T12:38:50.816Z;false;Adobe;Suscripciones
+BBVA;Charity, gifts;COP;1000000;1000000;Expense;Transfer;Compra Celular Mariela Martinez;2024-12-13T20:00:00.000Z;false;TC VICTOR DOMINGUEZ / ALKOSTO;
+NU CAJITAS;Transfer, withdraw;COP;400718.47;400718.47;Income;Cash;AHORRO;2024-12-13T19:30:00.000Z;true;NU;
+NU CUENTA AHORROS;Transfer, withdraw;COP;400000;400000;Income;Cash;Ahorros;2024-12-13T19:30:00.000Z;true;NU;
+NU CUENTA AHORROS;Transfer, withdraw;COP;400718.47;400718.47;Expense;Cash;AHORRO;2024-12-13T19:30:00.000Z;true;NU;
+BBVA;Transfer, withdraw;COP;400000;400000;Expense;Cash;Ahorros;2024-12-13T19:30:00.000Z;true;NU;
+BBVA;Energy, utilities;COP;280839;280839;Expense;Transfer;LUZ NOVIEMBRE 2024 INSCREDIAL;2024-12-13T19:00:00.000Z;false;ESSA;
+TC BBVA;Transfer, withdraw;COP;5056244.5;5056244.5;Expense;Cash;;2024-08-01T21:55:17.036Z;true;;

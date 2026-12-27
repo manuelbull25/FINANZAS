@@ -1,0 +1,6 @@
+{
+  "name": "Miel Finanzas",
+  "description": "Salud financiera estilo Apple con sincronización de Gmail, presupuestos, pronósticos, conciliación de extractos y tu gatica asistente interactiva.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
